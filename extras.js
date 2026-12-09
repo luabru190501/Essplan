@@ -2,8 +2,8 @@
    Gemeinsam gespeichert unter haushalte/<id>/ausgaben, /umzug, /einkauf. */
 
 const X_LS = "essplan-extras";
-let X = { ausgaben: {}, umzug: { datum: "", items: {} }, fav: {} };
-try { const s = JSON.parse(localStorage.getItem(X_LS) || "null"); if (s) X = { ausgaben: s.ausgaben || {}, umzug: s.umzug || { datum: "", items: {} }, fav: s.fav || {} }; } catch (e) { /* ignorieren */ }
+let X = { ausgaben: {}, umzug: { datum: "", items: {} }, fav: {}, basis: {} };
+try { const s = JSON.parse(localStorage.getItem(X_LS) || "null"); if (s) X = { ausgaben: s.ausgaben || {}, umzug: s.umzug || { datum: "", items: {} }, fav: s.fav || {}, basis: s.basis || {} }; } catch (e) { /* ignorieren */ }
 function xSave() { try { localStorage.setItem(X_LS, JSON.stringify(X)); } catch (e) { /* ignorieren */ } }
 function xPatch(path, p) {
   xSave();
@@ -20,12 +20,13 @@ function extrasConnect() {
       if (v) apply(v);
       else if (first && local()) sync.api.set(sync.api.ref(sync.db, base + path), local()).catch(() => {});
       first = false; xSave();
-      if (ui.area === "haushalt" || ui.tab === "einkauf" || ui.area === "start") render(true);
+      if (ui.area === "haushalt" || ui.area === "essen" || ui.area === "start") render(true);
     });
   };
   watch("ausgaben", v => { X.ausgaben = v; }, () => Object.keys(X.ausgaben).length ? X.ausgaben : null);
   watch("umzug", v => { X.umzug = { datum: v.datum || "", items: v.items || {} }; }, () => (X.umzug.datum || Object.keys(X.umzug.items).length) ? X.umzug : null);
   watch("einkauf/favoriten", v => { X.fav = v; }, () => Object.keys(X.fav).length ? X.fav : null);
+  watch("einkauf/basis", v => { X.basis = v; }, () => Object.keys(X.basis || {}).length ? X.basis : null);
 }
 const newId = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
 const pname = i => (typeof P !== "undefined" ? P.settings.names[i] : ["Luana", "Derin"][i]) || "?";

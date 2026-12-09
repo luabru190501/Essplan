@@ -272,6 +272,7 @@ function shoppingList(w) {
     for (const [k, q] of recipeItems(d.recipe, s.sel)) { need[k] = (need[k] || 0) + q * f; (usedBy[k] = usedBy[k] || new Set()).add(d.short); }
     for (const x of d.recipe.pantry || []) (pantry[x] = pantry[x] || new Set()).add(d.short);
   }
+  if (typeof basisItems === "function") for (const b of basisItems(w)) { need[b.key] = (need[b.key] || 0) + b.qty; (usedBy[b.key] = usedBy[b.key] || new Set()).add(b.group); }
   const rows = Object.keys(need).map(k => {
     const p = w.products[k], packs = Math.max(1, Math.ceil(need[k] / p.pack - 1e-9));
     return { key: enc(k), p, cat: catOf(p), need: need[k], packs, cost: packs * p.price, statt: p.statt ? packs * p.statt : null, days: [...usedBy[k]], have: !!s.have[enc(k)] };
@@ -486,6 +487,7 @@ function viewWoche(w) {
           : sp ? `<b>${SPECIAL[sp].name}</b><div class="meta"><span>${SPECIAL[sp].sub}</span></div>` : `<b class="muted">Kochfrei</b>`}
           <button class="swap" data-swap="${k}" data-week="${w.id}">${r ? "Tauschen" : "Gericht wählen"}</button></div></div>`;
     }).join("")}</div></div>
+    ${typeof basisCard === "function" ? basisCard(w) : ""}
     <p class="footer">${esc(w.updated)}</p>`;
 }
 
