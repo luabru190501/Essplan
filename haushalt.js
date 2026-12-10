@@ -7,6 +7,8 @@ const ROOMS = {
   wohnung: { name: "Wohnung", color: "basil", icon: '<path d="M8 30L32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M26 54V40h12v14"/>' },
   schlaf: { name: "Schlafzimmer", color: "plum", icon: '<path d="M6 46V20M58 46V34a8 8 0 0 0-8-8H26v20"/><path d="M6 40h52M6 46h52"/><circle cx="16" cy="32" r="5"/>' },
   waesche: { name: "Wäsche", color: "saffron", icon: '<rect x="10" y="8" width="44" height="50" rx="6"/><circle cx="32" cy="36" r="13"/><path d="M16 16h8"/><path d="M24 38c4-4 12 4 16 0"/>' },
+  flur: { name: "Flur & Eingang", color: "saffron", icon: '<path d="M18 56V8h28v48"/><path d="M12 56h40"/><circle cx="38" cy="34" r="2"/>' },
+  zimmer: { name: "Büro", color: "plum", icon: '<rect x="10" y="24" width="44" height="12" rx="3"/><path d="M16 36v18M48 36v18M10 24V12h18v12"/>' },
   aussen: { name: "Balkon & Abfall", color: "saffron", icon: '<path d="M14 18h36l-4 38H18z"/><path d="M8 18h48M24 18v-6h16v6M26 28v20M38 28v20"/>' }
 };
 
@@ -18,6 +20,10 @@ const PUTZ_DEFAULT = [
   { id: "bad1", name: "Bad putzen (WC, Lavabo, Dusche)", room: "bad", min: 30, every: 7 },
   { id: "bad2", name: "Zweites Bad putzen", room: "bad", min: 20, every: 7, needsBaths: 2 },
   { id: "staubsaugen", name: "Staubsaugen: Wohnküche, Flur, Schlafzimmer, Büro", room: "wohnung", min: 30, every: 7 },
+  { id: "wohnkueche", name: "Wohnküche aufräumen (Esstisch, Sofa, Ablagen)", room: "wohnung", min: 10, every: 2 },
+  { id: "wc", name: "WC und Lavabo kurz abwischen", room: "bad", min: 5, every: 3 },
+  { id: "flur", name: "Flur: Schuhe ordnen und Boden wischen", room: "flur", min: 10, every: 14 },
+  { id: "zimmer2", name: "Büro aufräumen, Schreibtisch abwischen und lüften", room: "zimmer", min: 15, every: 14 },
   { id: "kueche-gross", name: "Küche gründlich: Herd, Fronten, Spüle", room: "kueche", min: 25, every: 7 },
   { id: "handtuecher", name: "Handtücher wechseln", room: "bad", min: 5, every: 7 },
   { id: "boden", name: "Böden feucht wischen", room: "wohnung", min: 30, every: 14 },
