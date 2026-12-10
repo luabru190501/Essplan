@@ -15,7 +15,7 @@
 <title>Unser Zuhause</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Hanken+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Layout: App für das iPhone. Untere Tab-Leiste (Heute, Woche, Gerichte, Einkauf), Inhalte in einer Spalte,
    Rezepte und Auswahl als Blatt, das von unten hochfährt, Kochmodus im Vollbild. */
@@ -594,6 +594,25 @@ main { gap: 22px; }
 .art-ocean { background: radial-gradient(circle at 28% 18%, #e4f0f5, #a2c5d4); }
 .art-plum { background: radial-gradient(circle at 28% 18%, #efe2ea, #c9abbd); }
 .hero { box-shadow: 0 14px 34px rgb(60 40 20 / .14); }
+
+/* Kräftigere Schrift: runde, fette Titel, besser lesbarer Text */
+:root, :root[data-theme] { --font-display: "Bricolage Grotesque", ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif; --font-body: "Hanken Grotesk", -apple-system, system-ui, sans-serif; }
+body { font-weight: 500; }
+h1, h2, h3 { font-weight: 800; letter-spacing: -0.02em; }
+h1 { font-size: 32px; }
+.hero-body h2, .sheet h2 { font-size: 27px; line-height: 1.1; font-weight: 800; }
+.weekbar .wk b, .stat b, .tile b, .factgrid b, .day .date b, .day .info button.name, .pinfo b, .ktxt b, .pick b, .dish .txt b, .daychip b, .banner .spark, .steps li::before, .cook-num, .kday .n, .xrow b, .saldo .big, .area-txt b, .stepper b.num { font-weight: 800; letter-spacing: -0.01em; }
+.tile b { font-size: 24px; }
+.day .info button.name, .pinfo b, .ktxt b, .pick b, .dish .txt b { font-size: 17px; line-height: 1.2; }
+.day .date b { font-size: 19px; }
+.daychip b { font-size: 15px; }
+.chip, .weekbar .wk, .search, .sync, .fav button { font-weight: 700; }
+.cing, .brow span:last-child { font-family: var(--font-body); font-weight: 600; }
+.home-txt h1, .home-hero h1 { font-weight: 800; font-size: 34px; line-height: 1.05; }
+.seg button, .tabbar button { font-weight: 800; }
+.art svg.ico { stroke-width: 2.2; opacity: 1; }
+.seg button { white-space: nowrap; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.seg button .badge, .seg button .count { position: static; }
 </style>
 </head>
 <body>
