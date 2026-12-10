@@ -5,7 +5,7 @@ const WOCHEN = [
     "id": "2026-KW51",
     "start": "2026-12-14",
     "label": "Woche ab Mo 14.12. · Grosseinkauf Sa 12.12. · Migros-Aktionen bis Mi 16.12.",
-    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Aldi-Aktionen (Basis-Sugo, Jasminreis, Magerquark) von rappn.ch, solange Vorrat; Migros-Aktionen von eini.app und rappn.ch geprüft, aber nichts davon passt in den Plan. Alle anderen Preise sind geschätzt. Rezeptideen von Fooby und GialloZafferano sowie eigene Rezepte, in eigenen Worten.",
+    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Aldi-Aktionen (Basis-Sugo, Jasminreis, Magerquark, Vollmilch) von rappn.ch, solange Vorrat; Migros-Aktionen von eini.app und rappn.ch geprüft, aber nichts davon passt in den Plan. Alle anderen Preise sind geschätzt. Neue Rezepte, in eigenen Worten; ein Rezept nach Fooby.",
     "products": {
       "rigatoni": {
         "name": "La Molisana Mezzi Rigatoni",
@@ -147,26 +147,6 @@ const WOCHEN = [
         "cat": "vorrat",
         "approx": true
       },
-      "raclette": {
-        "name": "Raccard Raclette Nature, Scheiben",
-        "label": "ca. 200 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 200,
-        "price": 3.1,
-        "cat": "kuehl",
-        "approx": true
-      },
-      "bohnen": {
-        "name": "Weisse Bohnen",
-        "label": "Dose, 400 g",
-        "store": "Aldi",
-        "unit": "dose",
-        "pack": 1,
-        "price": 0.89,
-        "approx": true,
-        "cat": "vorrat"
-      },
       "spinat": {
         "name": "Blattspinat, tiefgekühlt",
         "label": "750 g",
@@ -176,16 +156,6 @@ const WOCHEN = [
         "price": 2.29,
         "approx": true,
         "cat": "tk"
-      },
-      "rindchinoise": {
-        "name": "Fondue Chinoise Rind, tiefgekühlt",
-        "label": "400 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 400,
-        "price": 13.1,
-        "cat": "tk",
-        "approx": true
       },
       "gemuesemix": {
         "name": "Farmer's Best Schweizer Gemüsemischung, tiefgekühlt",
@@ -266,26 +236,6 @@ const WOCHEN = [
         "cat": "vorrat",
         "approx": true
       },
-      "agnesi": {
-        "name": "Agnesi Tomatensauce Basilico",
-        "label": "3 × 400 g",
-        "store": "Migros",
-        "unit": "dose",
-        "pack": 3,
-        "price": 5.9,
-        "cat": "vorrat",
-        "approx": true
-      },
-      "kabeljau": {
-        "name": "Kabeljaurückenfilets, MSC",
-        "label": "450 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 450,
-        "price": 14.95,
-        "cat": "fleisch",
-        "approx": true
-      },
       "patatli": {
         "name": "Kartoffeln Patatli",
         "label": "600 g",
@@ -314,26 +264,6 @@ const WOCHEN = [
         "pack": 1,
         "price": 2.99,
         "cat": "gemuese",
-        "approx": true
-      },
-      "lachs": {
-        "name": "Lachsfilet ohne Haut, ASC",
-        "label": "500 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 500,
-        "price": 12.95,
-        "cat": "fleisch",
-        "approx": true
-      },
-      "philadelphia": {
-        "name": "Philadelphia Balance",
-        "label": "2 × 200 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 400,
-        "price": 3.9,
-        "cat": "kuehl",
         "approx": true
       },
       "tofu": {
@@ -405,16 +335,6 @@ const WOCHEN = [
         "price": 2.29,
         "approx": true,
         "cat": "kuehl"
-      },
-      "walnuss": {
-        "name": "Happy Harvest Walnusskerne",
-        "label": "500 g",
-        "store": "Aldi",
-        "unit": "g",
-        "pack": 500,
-        "price": 4.89,
-        "cat": "vorrat",
-        "approx": true
       },
       "couscous": {
         "name": "Couscous",
@@ -515,16 +435,6 @@ const WOCHEN = [
         "approx": true,
         "cat": "gemuese"
       },
-      "wraps": {
-        "name": "Weizentortillas",
-        "label": "8 Stück",
-        "store": "Aldi",
-        "unit": "stk",
-        "pack": 8,
-        "price": 2.29,
-        "approx": true,
-        "cat": "brot"
-      },
       "cottage": {
         "name": "Cottage Cheese nature",
         "label": "200 g",
@@ -544,26 +454,6 @@ const WOCHEN = [
         "price": 2.8,
         "approx": true,
         "cat": "brot"
-      },
-      "weisskabis": {
-        "name": "Weisskabis",
-        "label": "1 Kopf, ca. 1,5 kg",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 1500,
-        "price": 2.4,
-        "cat": "gemuese",
-        "approx": true
-      },
-      "karotten": {
-        "name": "Karotten",
-        "label": "1 kg, ca. 8 Stück",
-        "store": "Migros",
-        "unit": "stk",
-        "pack": 8,
-        "price": 2,
-        "approx": true,
-        "cat": "gemuese"
       },
       "lauch47": {
         "name": "Bio-Lauch",
@@ -615,26 +505,6 @@ const WOCHEN = [
         "cat": "gemuese",
         "approx": true
       },
-      "linsen": {
-        "name": "Rote Linsen",
-        "label": "500 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 500,
-        "price": 2.5,
-        "approx": true,
-        "cat": "vorrat"
-      },
-      "aepfel": {
-        "name": "Jazz Äpfel",
-        "label": "1 kg, ca. 6 Stück",
-        "store": "Migros",
-        "unit": "stk",
-        "pack": 6,
-        "price": 3.95,
-        "cat": "gemuese",
-        "approx": true
-      },
       "aubergine": {
         "name": "Bio-Auberginen",
         "label": "1 Stück, ca. 300 g",
@@ -643,16 +513,6 @@ const WOCHEN = [
         "pack": 1,
         "price": 1.15,
         "cat": "gemuese",
-        "approx": true
-      },
-      "gnocchi47": {
-        "name": "Anna's Best Gnocchi Caprese",
-        "label": "2 × 400 g",
-        "store": "Migros",
-        "unit": "g",
-        "pack": 800,
-        "price": 7.9,
-        "cat": "kuehl",
         "approx": true
       },
       "suesskartoffeln": {
@@ -693,730 +553,366 @@ const WOCHEN = [
         "price": 3.2,
         "cat": "vorrat",
         "approx": true
+      },
+      "basilikum": {
+        "name": "Basilikum Topf",
+        "label": "1 Topf",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 2.5,
+        "cat": "gemuese",
+        "approx": true
+      },
+      "pizzateig": {
+        "name": "Pizzateig ausgewalzt, rechteckig",
+        "label": "1 Stück, 380 g",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 2.6,
+        "cat": "kuehl",
+        "approx": true
+      },
+      "tortelloni": {
+        "name": "Anna's Best Tortelloni Ricotta & Spinat",
+        "label": "500 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 500,
+        "price": 4.9,
+        "cat": "kuehl",
+        "approx": true
+      },
+      "pesto": {
+        "name": "Pesto alla Genovese",
+        "label": "Glas, 190 g",
+        "store": "Aldi",
+        "unit": "stk",
+        "pack": 1,
+        "price": 2.49,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "kapern": {
+        "name": "Kapern",
+        "label": "Glas, 100 g",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 1.9,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "bresaola": {
+        "name": "Bresaola vom Rind, geschnitten",
+        "label": "80 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 80,
+        "price": 5.2,
+        "cat": "fleisch",
+        "approx": true
+      },
+      "salbei": {
+        "name": "Salbei Topf",
+        "label": "1 Topf",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 2.2,
+        "cat": "gemuese",
+        "approx": true
+      },
+      "dorade": {
+        "name": "Dorade-Royale-Filets, tiefgekühlt",
+        "label": "ca. 500 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 500,
+        "price": 11.9,
+        "cat": "tk",
+        "approx": true
+      },
+      "crevetten": {
+        "name": "Crevetten ASC, tiefgekühlt",
+        "label": "300 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 300,
+        "price": 8.9,
+        "cat": "tk",
+        "approx": true
+      },
+      "pouletbrust": {
+        "name": "Optigal Pouletbrust-Schnitzel",
+        "label": "ca. 500 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 500,
+        "price": 10.9,
+        "cat": "fleisch",
+        "approx": true
+      },
+      "rahm": {
+        "name": "Vollrahm",
+        "label": "200 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 200,
+        "price": 1.95,
+        "cat": "kuehl",
+        "approx": true
+      },
+      "mehl": {
+        "name": "Weissmehl",
+        "label": "1 kg",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 1000,
+        "price": 1.4,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "paniermehl": {
+        "name": "Paniermehl",
+        "label": "250 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 250,
+        "price": 1.5,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "kuchenteig": {
+        "name": "Kuchenteig rund, ausgewalzt",
+        "label": "1 Stück",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 2.6,
+        "cat": "kuehl",
+        "approx": true
+      },
+      "rucola": {
+        "name": "Rucola",
+        "label": "100 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 100,
+        "price": 2.2,
+        "cat": "gemuese",
+        "approx": true
+      },
+      "gruenebohnen": {
+        "name": "Grüne Bohnen, tiefgekühlt",
+        "label": "600 g",
+        "store": "Aldi",
+        "unit": "g",
+        "pack": 600,
+        "price": 2.6,
+        "cat": "tk",
+        "approx": true
+      },
+      "milch": {
+        "name": "Vollmilch 3,5 %",
+        "label": "1 l",
+        "store": "Aldi",
+        "unit": "stk",
+        "pack": 1,
+        "price": 1.39,
+        "cat": "kuehl"
+      },
+      "hoernli": {
+        "name": "Hörnli",
+        "label": "500 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 500,
+        "price": 1.7,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "apfelmus": {
+        "name": "Apfelmus",
+        "label": "Glas, 360 g",
+        "store": "Migros",
+        "unit": "stk",
+        "pack": 1,
+        "price": 1.7,
+        "cat": "vorrat",
+        "approx": true
+      },
+      "rindsgulasch": {
+        "name": "Rindsgulasch IP-SUISSE",
+        "label": "ca. 600 g",
+        "store": "Migros",
+        "unit": "g",
+        "pack": 600,
+        "price": 12.9,
+        "cat": "fleisch",
+        "approx": true
+      },
+      "linsendose": {
+        "name": "Linsen, Dose",
+        "label": "Dose, 400 g",
+        "store": "Aldi",
+        "unit": "dose",
+        "pack": 1,
+        "price": 1.19,
+        "cat": "vorrat",
+        "approx": true
       }
     },
     "recipes": [
       {
-        "id": "pasta-piselli",
-        "name": "Pasta e piselli mit Ricotta und Zitrone",
+        "id": "pasta-pomodoro",
+        "name": "Spaghetti al pomodoro mit Basilikum",
         "tags": [
           "italienisch",
           "vegetarisch",
           "schnell"
         ],
-        "time": "25 Min.",
-        "minutes": 25,
-        "protein": 38,
-        "kcal": 785,
+        "time": "20 Min.",
+        "minutes": 20,
+        "protein": 22,
+        "kcal": 590,
         "items": [
           [
-            "rigatoni",
-            400
+            "spaghetti",
+            480
           ],
           [
-            "erbsen",
-            600
+            "sugo",
+            2
           ],
           [
-            "ricotta",
-            250
-          ],
-          [
-            "zwiebeln",
+            "basilikum",
             1
           ],
           [
-            "zitronen",
-            1
+            "knoblauch",
+            2
           ],
           [
             "grana",
-            1
+            0.5
           ]
         ],
         "pantry": [
           "Olivenöl",
-          "Gemüsebouillon",
           "Salz",
           "Pfeffer"
         ],
         "ingredients": [
-          "400 g Mezzi Rigatoni",
-          "600 g tiefgekühlte Erbsen",
-          "250 g Ricotta",
-          "1 Zwiebel",
-          "1 Zitrone",
-          "120 g Grana Padano gerieben",
-          "3 EL Olivenöl",
-          "5 dl Gemüsebouillon",
+          "480 g Spaghetti",
+          "2 Gläser Basis-Sugo",
+          "1 Topf Basilikum",
+          "2 Knoblauchzehen",
+          "60 g Grana Padano, gerieben",
+          "2 EL Olivenöl",
           "Salz, Pfeffer"
         ],
         "steps": [
-          "Zwiebel fein hacken. Olivenöl in einem breiten Topf erhitzen und die Zwiebel 3 Minuten glasig dünsten.",
-          "Erbsen gefroren dazugeben, salzen, pfeffern und knapp mit Gemüsebouillon bedecken. Zugedeckt 10 Minuten köcheln, bis sie weich sind.",
-          "Inzwischen die Mezzi Rigatoni in viel Salzwasser 2 Minuten kürzer als angegeben kochen. Eine Tasse Kochwasser aufheben.",
-          "Etwa einen Drittel der Erbsen mit dem Stabmixer grob pürieren, damit die Sauce cremig wird.",
-          "Pasta abgiessen, zu den Erbsen geben und mit etwas Kochwasser 2 Minuten fertig garen, bis alles sämig ist.",
-          "Topf vom Herd ziehen. Ricotta, Grana Padano und abgeriebene Schale der Zitrone unterrühren und mit etwas Zitronensaft abschmecken.",
-          "Für die Lunchboxen: Die Pasta zieht nach. Mit einem Schluck Wasser aufwärmen oder lauwarm wie einen Pastasalat essen."
-        ],
-        "source": {
-          "name": "GialloZafferano",
-          "url": "https://blog.giallozafferano.it/saporediarianna/ricetta-pasta-e-piselli-surgelati/"
-        }
-      },
-      {
-        "id": "pollo-cacciatora",
-        "name": "Pollo alla cacciatora mit Oliven und Polenta",
-        "tags": [
-          "italienisch",
-          "poulet"
-        ],
-        "time": "20 Min. + 45 Min. Schmoren",
-        "minutes": 65,
-        "protein": 52,
-        "kcal": 810,
-        "items": [
-          [
-            "pouletschenkel",
-            1000
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            3
-          ],
-          [
-            "tomatendose",
-            2
-          ],
-          [
-            "oliven",
-            100
-          ],
-          [
-            "polenta",
-            200
-          ],
-          [
-            "grana",
-            0.33
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Weisswein",
-          "Weissweinessig",
-          "Gemüsebouillon",
-          "Rosmarin",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "1000 g Poulet-Oberschenkel",
-          "2 Rüebli",
-          "1 Zwiebel",
-          "3 Knoblauchzehen",
-          "2 Dosen gehackte Tomaten (800 g)",
-          "100 g schwarze Oliven",
-          "1 dl Weisswein",
-          "2 EL Weissweinessig",
-          "200 g Polenta",
-          "8 dl Gemüsebouillon",
-          "40 g Grana Padano gerieben",
-          "2 EL Olivenöl",
-          "Rosmarin, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Poulet-Oberschenkel trocken tupfen, salzen und pfeffern. Olivenöl in einem Schmortopf erhitzen und das Fleisch rundum 8 Minuten goldbraun anbraten, dann herausnehmen.",
-          "Zwiebel, Rüebli und Knoblauch fein hacken und im Bratfett 5 Minuten andünsten.",
-          "Mit Weisswein und Weissweinessig ablöschen und kurz einkochen lassen. Tomaten, Oliven und Rosmarin dazugeben.",
-          "Fleisch zurück in den Topf legen, zudecken und bei kleiner Hitze 40 bis 45 Minuten schmoren, ab und zu wenden.",
-          "Nach 30 Minuten die Gemüsebouillon aufkochen, Polenta einrühren und bei kleiner Hitze unter Rühren 10 bis 15 Minuten quellen lassen.",
-          "Grana Padano unter die Polenta rühren und mit Salz abschmecken. Mit Poulet und Sauce servieren.",
-          "Für die Lunchboxen: Übrige Polenta in eine Form streichen und fest werden lassen. Am nächsten Tag in Scheiben mit Poulet und Sauce aufwärmen."
-        ],
-        "source": {
-          "name": "GialloZafferano",
-          "url": "https://blog.giallozafferano.it/letortediziadebby/cosce-di-pollo-alla-cacciatora/"
-        },
-        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
-        "prep": [
-          {
-            "daysBefore": 1,
-            "text": "Poulet-Oberschenkel aus dem Tiefkühler in den Kühlschrank legen"
-          }
+          "Reichlich Salzwasser aufkochen.",
+          "Knoblauch fein hacken und in Olivenöl bei mittlerer Hitze 1 Minute andünsten, ohne dass er braun wird.",
+          "Basis-Sugo dazugeben und 8 Minuten leise köcheln lassen.",
+          "Spaghetti im Salzwasser nach Packungsangabe bissfest kochen und ein Tässchen Kochwasser aufbewahren.",
+          "Spaghetti in die Sauce geben, mit einem Schuss Kochwasser vermengen und mit Salz und Pfeffer abschmecken.",
+          "Basilikum zupfen und mit dem Grana Padano über die Teller streuen.",
+          "Tipp für die Lunchboxen: Etwas mehr Sauce einfüllen, die Pasta saugt sie über Nacht auf. Kalt oder aufgewärmt gut."
         ]
       },
       {
-        "id": "pasta-patate",
-        "name": "Pasta e patate mit Raclettekäse",
+        "id": "spaghetti-aglio-olio",
+        "name": "Spaghetti aglio, olio e peperoncino mit Erbsen",
         "tags": [
           "italienisch",
-          "vegetarisch"
-        ],
-        "time": "40 Min.",
-        "minutes": 40,
-        "protein": 30,
-        "kcal": 750,
-        "items": [
-          [
-            "kartoffeln",
-            800
-          ],
-          [
-            "fusilli",
-            300
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            1
-          ],
-          [
-            "raclette",
-            200
-          ],
-          [
-            "grana",
-            0.33
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Tomatenpüree",
-          "Gemüsebouillon",
-          "Rosmarin",
-          "Chili",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "800 g Kartoffeln",
-          "300 g Fusilli",
-          "2 Rüebli",
-          "1 Zwiebel",
-          "1 Knoblauchzehe",
-          "2 EL Tomatenpüree",
-          "1,2 l Gemüsebouillon",
-          "200 g Raclettekäse",
-          "40 g Grana Padano gerieben",
-          "3 EL Olivenöl",
-          "Rosmarin, Chili, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Zwiebel, Rüebli und Knoblauch fein hacken. Kartoffeln schälen und in kleine Würfel schneiden.",
-          "Olivenöl in einem grossen Topf erhitzen. Zwiebel, Rüebli, Knoblauch, Rosmarin und Chili 6 Minuten sanft andünsten.",
-          "Tomatenpüree 1 Minute mitrösten, Kartoffeln dazugeben, mit Gemüsebouillon bedecken und 12 Minuten köcheln.",
-          "Einen Teil der Kartoffeln mit einer Kelle zerdrücken. Fusilli dazugeben und unter häufigem Rühren 10 bis 12 Minuten garen, bei Bedarf Bouillon nachgiessen.",
-          "Die Konsistenz soll cremig und nicht suppig sein. Mit Salz und Pfeffer abschmecken.",
-          "Raclettekäse würfeln und zusammen mit Grana Padano unterrühren, bis er schmilzt. Sofort servieren.",
-          "Für die Lunchboxen: Dickt stark ein. Mit einem Schluck Wasser oder Bouillon aufwärmen."
-        ],
-        "source": {
-          "name": "GialloZafferano",
-          "url": "https://blog.giallozafferano.it/ricettechepassione/pasta-e-patate-alla-napoletana/"
-        },
-        "note": "Das Originalrezept enthält Fleisch. Hier ohne, der Raclettekäse sorgt für den würzigen Geschmack."
-      },
-      {
-        "id": "pasta-fagioli",
-        "name": "Pasta e fagioli mit Rosmarin und Spinat",
-        "tags": [
-          "italienisch",
-          "vegetarisch"
-        ],
-        "time": "35 Min.",
-        "minutes": 35,
-        "protein": 30,
-        "kcal": 650,
-        "items": [
-          [
-            "bohnen",
-            3
-          ],
-          [
-            "rigatoni",
-            300
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "tomatendose",
-            1
-          ],
-          [
-            "spinat",
-            200
-          ],
-          [
-            "grana",
-            0.67
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Gemüsebouillon",
-          "Rosmarin",
-          "Chili",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "3 Dosen weisse Bohnen",
-          "300 g Mezzi Rigatoni",
-          "2 Rüebli",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 Dose gehackte Tomaten (400 g)",
-          "1,2 l Gemüsebouillon",
-          "200 g Blattspinat, tiefgekühlt",
-          "80 g Grana Padano gerieben",
-          "3 EL Olivenöl",
-          "Rosmarin, Chili, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Zwiebel, Rüebli und Knoblauch fein hacken. Weisse Bohnen in einem Sieb abspülen.",
-          "Olivenöl in einem Topf erhitzen und das Gemüse mit Rosmarin und Chili 5 Minuten andünsten.",
-          "Tomaten und die Hälfte der Bohnen dazugeben, mit Gemüsebouillon auffüllen und 10 Minuten köcheln.",
-          "Mit dem Stabmixer kurz anpürieren, damit die Suppe sämig wird. Die restlichen Bohnen dazugeben.",
-          "Mezzi Rigatoni und Blattspinat in den Topf geben und unter gelegentlichem Rühren 11 bis 12 Minuten garen.",
-          "Mit Salz und Pfeffer abschmecken und mit Grana Padano und einem Schuss Olivenöl servieren.",
-          "Für die Lunchboxen: Wird über Nacht dick wie ein Eintopf. Mit etwas Wasser aufwärmen."
-        ]
-      },
-      {
-        "id": "rind-wok",
-        "name": "Rindfleisch-Wok mit Gemüse, Ei und Jasminreis",
-        "tags": [
-          "rind",
+          "vegetarisch",
           "schnell"
         ],
-        "time": "25 Min.",
-        "minutes": 25,
-        "protein": 38,
-        "kcal": 650,
-        "items": [
-          [
-            "rindchinoise",
-            400
-          ],
-          [
-            "gemuesemix",
-            600
-          ],
-          [
-            "jasminreis",
-            350
-          ],
-          [
-            "eier",
-            4
-          ],
-          [
-            "fruehlingszw",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "ingwer",
-            20
-          ]
-        ],
-        "pantry": [
-          "Sojasauce",
-          "Maisstärke",
-          "Öl",
-          "Salz"
-        ],
-        "ingredients": [
-          "400 g Rindfleisch (Fondue Chinoise), tiefgekühlt",
-          "600 g Schweizer Gemüsemischung, tiefgekühlt",
-          "350 g Jasminreis",
-          "4 Eier",
-          "1 Bund Frühlingszwiebeln",
-          "2 Knoblauchzehen",
-          "20 g Ingwer",
-          "4 EL Sojasauce",
-          "1 EL Maisstärke",
-          "2 EL Öl",
-          "Salz"
-        ],
-        "steps": [
-          "Jasminreis mit der doppelten Menge Wasser und etwas Salz aufkochen und zugedeckt bei kleinster Hitze 12 Minuten garen.",
-          "Rindfleisch trocken tupfen, wenn nötig in Streifen schneiden und mit Maisstärke und der Hälfte der Sojasauce mischen.",
-          "Knoblauch und Ingwer fein hacken, Frühlingszwiebeln in Ringe schneiden.",
-          "Eier verquirlen, in einem Wok oder einer grossen Bratpfanne in wenig Öl stocken lassen, grob zerteilen und herausnehmen.",
-          "Restliches Öl stark erhitzen, Rindfleisch 2 Minuten scharf anbraten und herausnehmen.",
-          "Gemüsemischung gefroren mit Knoblauch und Ingwer 5 Minuten unter Rühren braten. Fleisch, Eier, restliche Sojasauce und Frühlingszwiebeln untermischen.",
-          "Mit dem Jasminreis servieren.",
-          "Für die Lunchboxen: Reis und Wok zusammen einpacken und mit einem Spritzer Wasser aufwärmen."
-        ],
-        "note": "Tiefgekühlt einkaufen und bis zum Vortag im Tiefkühler lassen.",
-        "prep": [
-          {
-            "daysBefore": 1,
-            "text": "Rindfleisch (Fondue Chinoise) aus dem Tiefkühler in den Kühlschrank legen"
-          }
-        ]
-      },
-      {
-        "id": "spaghetti-ragu-linsen",
-        "name": "Spaghetti mit Rinds-Linsen-Ragù",
-        "tags": [
-          "italienisch",
-          "rind"
-        ],
-        "time": "15 Min. + 30 Min. Köcheln",
-        "minutes": 45,
-        "protein": 45,
-        "kcal": 850,
-        "items": [
-          [
-            "rinderhack",
-            500
-          ],
-          [
-            "rotelinsen",
-            100
-          ],
-          [
-            "spaghetti",
-            320
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "agnesi",
-            1
-          ],
-          [
-            "tomatendose",
-            1
-          ],
-          [
-            "grana",
-            0.33
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Gemüsebouillon",
-          "Oregano",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "500 g Rindshackfleisch",
-          "100 g rote Linsen",
-          "320 g Spaghetti",
-          "2 Rüebli",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 Glas Tomatensauce (400 g)",
-          "1 Dose gehackte Tomaten (400 g)",
-          "2 dl Gemüsebouillon",
-          "40 g Grana Padano gerieben",
-          "2 EL Olivenöl",
-          "Oregano, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Zwiebel, Rüebli und Knoblauch fein hacken.",
-          "Olivenöl in einem Topf erhitzen und das Rindshackfleisch 5 Minuten krümelig anbraten. Gemüse dazugeben und 4 Minuten mitdünsten.",
-          "Rote Linsen kurz abspülen und mit Tomatensauce, Tomaten, Gemüsebouillon und Oregano dazugeben.",
-          "Aufkochen und offen bei kleiner Hitze 25 bis 30 Minuten köcheln, bis die Linsen zerfallen. Ab und zu umrühren.",
-          "Inzwischen die Spaghetti in Salzwasser al dente kochen und abgiessen.",
-          "Ragù mit Salz und Pfeffer abschmecken, mit den Spaghetti mischen und mit Grana Padano bestreuen.",
-          "Für die Lunchboxen: Spaghetti und Ragù schon gemischt einpacken, dann bleibt alles saftig."
-        ],
-        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
-        "prep": [
-          {
-            "daysBefore": 1,
-            "text": "Rindshackfleisch aus dem Tiefkühler in den Kühlschrank legen"
-          }
-        ]
-      },
-      {
-        "id": "kabeljau-livornese",
-        "name": "Kabeljau alla livornese mit Ofen-Patatli",
-        "tags": [
-          "italienisch",
-          "fisch"
-        ],
-        "time": "35 Min.",
-        "minutes": 35,
-        "protein": 35,
+        "time": "15 Min.",
+        "minutes": 15,
+        "protein": 24,
         "kcal": 640,
         "items": [
           [
-            "kabeljau",
-            450
-          ],
-          [
-            "patatli",
-            1800
-          ],
-          [
-            "cherry",
-            500
-          ],
-          [
-            "oliven",
-            100
-          ],
-          [
-            "bohnen",
-            1
+            "spaghetti",
+            480
           ],
           [
             "knoblauch",
-            2
+            5
           ],
           [
-            "kraeuter",
-            0.5
-          ]
-        ],
-        "pantry": [
-          "Kapern",
-          "Olivenöl",
-          "Chili",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "450 g Kabeljaurückenfilet",
-          "1800 g Kartoffeln Patatli",
-          "500 g Cherrytomaten",
-          "100 g schwarze Oliven",
-          "1 Dose weisse Bohnen",
-          "2 EL Kapern",
-          "2 Knoblauchzehen",
-          "½ Topf Peterli",
-          "3 EL Olivenöl",
-          "Chili, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Ofen auf 220 °C vorheizen. Patatli halbieren, mit der Hälfte des Olivenöls und Salz mischen und auf einem Blech 25 Minuten backen.",
-          "Inzwischen Knoblauch in Scheiben schneiden, Cherrytomaten halbieren und weisse Bohnen abspülen.",
-          "Restliches Öl in einer grossen Bratpfanne erhitzen. Knoblauch und Chili 1 Minute andünsten, Cherrytomaten dazugeben und 5 Minuten köcheln.",
-          "Oliven, Kapern und Bohnen unterrühren, salzen und pfeffern.",
-          "Kabeljaurückenfilet in Stücke schneiden, leicht salzen und in die Sauce legen. Zugedeckt bei kleiner Hitze 8 bis 10 Minuten gar ziehen lassen.",
-          "Mit gehacktem Peterli bestreuen und mit den Ofen-Patatli servieren.",
-          "Für die Lunchboxen: Sanft aufwärmen, damit der Fisch saftig bleibt – oder lauwarm essen."
-        ],
-        "note": "Frischer Fisch: am Montag oder Dienstag kochen."
-      },
-      {
-        "id": "lachs-zitronen-pasta",
-        "name": "Zitronen-Lachs-Pasta mit Erbsen",
-        "tags": [
-          "fisch",
-          "schnell"
-        ],
-        "time": "25 Min.",
-        "minutes": 25,
-        "protein": 47,
-        "kcal": 795,
-        "items": [
-          [
-            "lachs",
-            500
-          ],
-          [
-            "fusilli",
-            400
-          ],
-          [
-            "erbsen",
-            400
-          ],
-          [
-            "philadelphia",
-            200
+            "peterli",
+            1
           ],
           [
             "zitronen",
             1
           ],
           [
-            "knoblauch",
-            2
+            "erbsen",
+            200
           ],
           [
-            "fruehlingszw",
-            1
+            "grana",
+            0.5
           ]
         ],
         "pantry": [
           "Olivenöl",
           "Salz",
-          "Pfeffer"
+          "Chiliflocken"
         ],
         "ingredients": [
-          "500 g Lachsfilet ohne Haut",
-          "400 g Fusilli",
-          "400 g tiefgekühlte Erbsen",
-          "200 g Philadelphia Balance",
+          "480 g Spaghetti",
+          "5 Knoblauchzehen",
+          "1 Topf Peterli",
           "1 Zitrone",
-          "2 Knoblauchzehen",
-          "1 Bund Frühlingszwiebeln",
-          "1 EL Olivenöl",
-          "Salz, Pfeffer"
+          "200 g Erbsen, tiefgekühlt",
+          "60 g Grana Padano, gerieben",
+          "4 EL Olivenöl",
+          "Salz, Chiliflocken"
         ],
         "steps": [
-          "Fusilli in reichlich Salzwasser al dente kochen, 4 Minuten vor Ende die Erbsen dazugeben. Eine Tasse Kochwasser aufheben, dann abgiessen.",
-          "Inzwischen Lachsfilet in Würfel schneiden und salzen. Knoblauch hacken, Frühlingszwiebeln in Ringe schneiden.",
-          "Olivenöl in einer grossen Bratpfanne erhitzen, den Lachs 3 Minuten rundum anbraten und herausnehmen.",
-          "Knoblauch und Frühlingszwiebeln 1 Minute andünsten. Philadelphia, abgeriebene Schale und Saft der Zitrone und etwas Kochwasser einrühren.",
-          "Pasta und Erbsen in die Sauce geben und gut mischen. Den Lachs vorsichtig unterheben.",
-          "Mit Pfeffer abschmecken und sofort servieren.",
-          "Für die Lunchboxen: Schmeckt auch kalt als Pastasalat. Zum Aufwärmen einen Schluck Wasser dazugeben."
-        ],
-        "note": "Frischer Fisch: am Montag oder Dienstag kochen."
+          "Salzwasser aufkochen und die Spaghetti nach Packungsangabe kochen, die Erbsen in den letzten 2 Minuten mitkochen.",
+          "Knoblauch in dünne Scheiben schneiden.",
+          "Olivenöl in einer grossen Pfanne bei kleiner Hitze erwärmen und den Knoblauch mit Chiliflocken 2 Minuten sanft gelb werden lassen.",
+          "Spaghetti und Erbsen abgiessen, ein Tässchen Kochwasser aufbewahren und alles in die Pfanne geben.",
+          "Mit einem Schuss Kochwasser, Zitronensaft und etwas Zitronenschale kräftig durchschwenken.",
+          "Peterli hacken und mit Grana Padano darüberstreuen.",
+          "Tipp für die Lunchboxen: Zitronensaft erst nach dem Aufwärmen dazugeben, sonst schmeckt es flach."
+        ]
       },
       {
-        "id": "tofu-teriyaki-bowl",
-        "name": "Knusprige Tofu-Teriyaki-Bowl mit Broccoli",
+        "id": "pasta-puttanesca",
+        "name": "Penne alla puttanesca (ohne Sardellen)",
         "tags": [
+          "italienisch",
           "vegetarisch",
           "schnell"
         ],
         "time": "25 Min.",
         "minutes": 25,
-        "protein": 33,
-        "kcal": 700,
+        "protein": 20,
+        "kcal": 620,
         "items": [
           [
-            "tofu",
-            800
-          ],
-          [
-            "broccoli",
-            500
-          ],
-          [
-            "jasminreis",
-            300
-          ],
-          [
-            "fruehlingszw",
-            1
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "ingwer",
-            20
-          ]
-        ],
-        "pantry": [
-          "Sojasauce",
-          "Honig",
-          "Maisstärke",
-          "Öl",
-          "Sesam",
-          "Salz"
-        ],
-        "ingredients": [
-          "800 g Tofu nature",
-          "500 g Broccoli",
-          "300 g Jasminreis",
-          "1 Bund Frühlingszwiebeln",
-          "2 Rüebli",
-          "2 Knoblauchzehen",
-          "20 g Ingwer",
-          "5 EL Sojasauce",
-          "2 EL Honig",
-          "1 EL Maisstärke",
-          "3 EL Öl",
-          "1 EL Sesam",
-          "Salz"
-        ],
-        "steps": [
-          "Jasminreis mit der doppelten Menge Wasser und Salz aufkochen und zugedeckt bei kleinster Hitze 12 Minuten garen.",
-          "Tofu trocken tupfen, in Würfel schneiden und mit Maisstärke bestäuben.",
-          "Für die Sauce Sojasauce, Honig, fein gehackten Knoblauch, geriebenen Ingwer und einen Schluck Wasser verrühren.",
-          "Öl in einer grossen Bratpfanne erhitzen und den Tofu 8 Minuten rundum knusprig braten.",
-          "Broccoli in Röschen teilen und Rüebli in Scheiben schneiden. In wenig Salzwasser 4 Minuten garen und abgiessen.",
-          "Sauce zum Tofu giessen und 1 Minute einkochen, bis sie glänzt. Frühlingszwiebeln in Ringe schneiden.",
-          "Reis, Gemüse und Tofu in Schalen anrichten und mit Frühlingszwiebeln und Sesam bestreuen.",
-          "Für die Lunchboxen: Schmeckt aufgewärmt und auch kalt. Sauce gut mit dem Reis mischen, damit nichts trocken wird."
-        ]
-      },
-      {
-        "id": "linsen-dal",
-        "name": "Rote-Linsen-Dal mit Spinat, Joghurt und Jasminreis",
-        "tags": [
-          "vegetarisch"
-        ],
-        "time": "30 Min.",
-        "minutes": 30,
-        "protein": 35,
-        "kcal": 795,
-        "items": [
-          [
-            "rotelinsen",
-            400
-          ],
-          [
-            "spinat",
-            400
+            "penne",
+            480
           ],
           [
             "tomatendose",
-            1
+            2
           ],
           [
-            "kokosmilch",
-            0.5
+            "oliven",
+            150
           ],
           [
-            "zwiebeln",
+            "kapern",
             1
           ],
           [
@@ -1424,234 +920,58 @@ const WOCHEN = [
             3
           ],
           [
-            "ingwer",
-            20
-          ],
-          [
-            "jasminreis",
-            250
-          ],
-          [
-            "joghurt",
-            250
-          ]
-        ],
-        "pantry": [
-          "Öl",
-          "Currypulver",
-          "Kreuzkümmel",
-          "Salz"
-        ],
-        "ingredients": [
-          "400 g rote Linsen",
-          "400 g Blattspinat, tiefgekühlt",
-          "1 Dose gehackte Tomaten (400 g)",
-          "½ Dose Kokosmilch (200 ml)",
-          "1 Zwiebel",
-          "3 Knoblauchzehen",
-          "20 g Ingwer",
-          "250 g Jasminreis",
-          "250 g Joghurt nature",
-          "2 EL Öl",
-          "2 TL Currypulver",
-          "1 TL Kreuzkümmel",
-          "Salz"
-        ],
-        "steps": [
-          "Zwiebel, Knoblauch und Ingwer fein hacken. Rote Linsen in einem Sieb abspülen.",
-          "Jasminreis mit der doppelten Menge Wasser und Salz aufkochen und zugedeckt bei kleinster Hitze 12 Minuten garen.",
-          "Öl in einem Topf erhitzen. Zwiebel 4 Minuten andünsten, dann Knoblauch, Ingwer, Currypulver und Kreuzkümmel 1 Minute mitrösten.",
-          "Linsen, Tomaten, Kokosmilch und so viel Wasser dazugeben, dass alles gut bedeckt ist. Aufkochen und 15 Minuten köcheln, bis die Linsen zerfallen.",
-          "Blattspinat dazugeben und 5 Minuten mitköcheln. Mit Salz abschmecken.",
-          "Dal mit Jasminreis und einem Klecks Joghurt servieren.",
-          "Für die Lunchboxen: Dal dickt ein. Mit einem Schluck Wasser aufwärmen, den Joghurt separat mitnehmen."
-        ],
-        "note": "Die übrige halbe Dose Kokosmilch passt ins Kürbis-Curry oder lässt sich einfrieren."
-      },
-      {
-        "id": "ofenkuerbis-kichererbsen",
-        "name": "Ofen-Kürbis mit Kichererbsen, Feta und Joghurt-Dip",
-        "tags": [
-          "vegetarisch"
-        ],
-        "time": "10 Min. + 35 Min. Ofen",
-        "minutes": 45,
-        "protein": 30,
-        "kcal": 825,
-        "items": [
-          [
-            "kuerbis",
-            800
-          ],
-          [
-            "ruebli",
-            4
+            "peterli",
+            1
           ],
           [
             "zwiebeln",
-            2
-          ],
-          [
-            "kichererbsen",
-            2
-          ],
-          [
-            "feta",
-            200
-          ],
-          [
-            "joghurt",
-            250
-          ],
-          [
-            "knoblauch",
             1
-          ],
-          [
-            "walnuss",
-            60
-          ],
-          [
-            "zitronen",
-            1
-          ],
-          [
-            "couscous",
-            200
           ]
         ],
         "pantry": [
           "Olivenöl",
-          "Kreuzkümmel",
-          "Paprikapulver",
           "Salz",
-          "Pfeffer"
+          "Chiliflocken"
         ],
         "ingredients": [
-          "800 g Butternut-Kürbis",
-          "4 Rüebli",
-          "2 Zwiebeln",
-          "2 Dosen Kichererbsen",
-          "200 g Feta",
-          "250 g Joghurt nature",
-          "1 Knoblauchzehe",
-          "60 g Walnüsse",
-          "1 Zitrone",
-          "200 g Couscous",
+          "480 g Penne",
+          "2 Dosen gehackte Tomaten",
+          "150 g schwarze Oliven, entsteint",
+          "1 Glas Kapern",
+          "3 Knoblauchzehen",
+          "1 Zwiebel",
+          "1 Topf Peterli",
           "3 EL Olivenöl",
-          "1 TL Kreuzkümmel",
-          "1 TL Paprikapulver",
-          "Salz, Pfeffer"
+          "Salz, Chiliflocken"
         ],
         "steps": [
-          "Ofen auf 220 °C vorheizen. Butternut-Kürbis schälen und würfeln, Rüebli in Stängel und Zwiebeln in Schnitze schneiden.",
-          "Kichererbsen abspülen, gut abtropfen lassen und mit dem Gemüse, Olivenöl, Kreuzkümmel, Paprikapulver und Salz mischen.",
-          "Auf einem Blech mit Backpapier verteilen und 30 bis 35 Minuten backen, nach der Hälfte wenden.",
-          "Couscous mit gleich viel kochendem Salzwasser übergiessen, zugedeckt 5 Minuten quellen lassen und auflockern.",
-          "Joghurt mit gepresstem Knoblauch, etwas Saft der Zitrone und Salz verrühren.",
-          "Walnüsse grob hacken. Ofengemüse auf dem Couscous anrichten, Feta darüberbröseln und mit Walnüssen und Joghurt-Dip servieren.",
-          "Für die Lunchboxen: Schmeckt kalt als Salat. Den Dip separat einpacken."
+          "Zwiebel und Knoblauch fein hacken, Oliven halbieren und Kapern abtropfen.",
+          "Olivenöl erhitzen und die Zwiebel 4 Minuten andünsten, dann den Knoblauch mit Chiliflocken 1 Minute mitbraten.",
+          "Gehackte Tomaten, Oliven und Kapern dazugeben und 12 Minuten einköcheln lassen.",
+          "Penne in Salzwasser bissfest kochen und abgiessen.",
+          "Penne mit der Sauce vermengen und mit Salz abschmecken, Kapern und Oliven sind schon salzig.",
+          "Peterli hacken und darüberstreuen.",
+          "Tipp für die Lunchboxen: Schmeckt aufgewärmt fast noch besser, wenn die Aromen durchgezogen sind."
         ]
       },
       {
-        "id": "polenta-pilze-ei",
-        "name": "Cremige Polenta mit Pilzragout und Spiegelei",
+        "id": "pasta-al-forno",
+        "name": "Überbackene Rigatoni mit Tomatensauce und Mozzarella",
         "tags": [
           "italienisch",
           "vegetarisch"
         ],
-        "time": "30 Min.",
-        "minutes": 30,
-        "protein": 32,
-        "kcal": 680,
+        "time": "20 Min. + 25 Min. Ofen",
+        "minutes": 45,
+        "protein": 30,
+        "kcal": 760,
         "items": [
           [
-            "polenta",
-            250
+            "rigatoni",
+            400
           ],
           [
-            "champignons",
-            500
-          ],
-          [
-            "eier",
-            8
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "philadelphia",
-            200
-          ],
-          [
-            "grana",
-            0.67
-          ],
-          [
-            "kraeuter",
-            0.5
-          ]
-        ],
-        "pantry": [
-          "Weisswein",
-          "Gemüsebouillon",
-          "Butter",
-          "Olivenöl",
-          "Thymian",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "250 g Polenta",
-          "500 g Champignons",
-          "8 Eier",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 dl Weisswein",
-          "1 l Gemüsebouillon",
-          "200 g Philadelphia Balance",
-          "80 g Grana Padano gerieben",
-          "2 EL Butter",
-          "2 EL Olivenöl",
-          "½ Topf Peterli",
-          "Thymian, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Gemüsebouillon in einem Topf aufkochen. Polenta unter Rühren einrieseln lassen und bei kleiner Hitze 10 bis 15 Minuten quellen lassen, öfter umrühren.",
-          "Champignons in Scheiben schneiden, Zwiebel und Knoblauch fein hacken.",
-          "Olivenöl in einer grossen Bratpfanne erhitzen und die Champignons 6 Minuten kräftig anbraten. Zwiebel, Knoblauch und Thymian 2 Minuten mitbraten.",
-          "Mit Weisswein ablöschen, Philadelphia einrühren und 3 Minuten sämig köcheln. Salzen und pfeffern.",
-          "Butter und Grana Padano unter die Polenta rühren.",
-          "Eier in einer zweiten Pfanne als Spiegeleier braten.",
-          "Polenta mit Pilzragout und Spiegelei anrichten und mit gehacktem Peterli bestreuen.",
-          "Für die Lunchboxen: Eier für die Boxen hart kochen statt braten. Polenta mit einem Schluck Wasser aufwärmen."
-        ],
-        "note": "Champignons: früh in der Woche kochen."
-      },
-      {
-        "id": "gnocchi-sorrentina",
-        "name": "Gnocchi alla sorrentina aus dem Ofen",
-        "tags": [
-          "italienisch",
-          "vegetarisch"
-        ],
-        "time": "10 Min. + 20 Min. Ofen",
-        "minutes": 30,
-        "protein": 28,
-        "kcal": 770,
-        "items": [
-          [
-            "gnocchi",
-            1000
-          ],
-          [
-            "agnesi",
+            "sugo",
             2
           ],
           [
@@ -1659,534 +979,328 @@ const WOCHEN = [
             2
           ],
           [
-            "zucchetti",
-            500
+            "grana",
+            0.5
           ],
           [
-            "grana",
-            0.33
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "basilikum",
+            1
           ]
         ],
         "pantry": [
           "Olivenöl",
-          "Oregano",
           "Salz",
           "Pfeffer"
         ],
         "ingredients": [
-          "1000 g Gnocchi",
-          "2 Gläser Tomatensauce (800 g)",
-          "2 Mozzarella (300 g)",
-          "500 g Zucchetti",
-          "40 g Grana Padano gerieben",
-          "1 EL Olivenöl",
-          "Oregano, Salz, Pfeffer"
+          "400 g Rigatoni",
+          "2 Gläser Basis-Sugo",
+          "300 g Mozzarella",
+          "60 g Grana Padano, gerieben",
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "1 Topf Basilikum",
+          "2 EL Olivenöl",
+          "Salz, Pfeffer"
         ],
         "steps": [
-          "Ofen auf 220 °C vorheizen. Zucchetti in kleine Würfel schneiden und in einer Bratpfanne in Olivenöl 4 Minuten anbraten.",
-          "Tomatensauce dazugeben, mit Oregano und Pfeffer würzen und kurz aufkochen.",
-          "Gnocchi in Salzwasser 2 Minuten vorkochen, bis sie aufsteigen, abtropfen lassen und mit der Sauce mischen.",
-          "Alles in eine grosse Gratinform geben. Mozzarella in Stücke zupfen und mit Grana Padano darüber verteilen.",
-          "In der Ofenmitte 15 bis 20 Minuten backen, bis der Käse goldbraun ist.",
-          "Kurz ruhen lassen und servieren.",
-          "Für die Lunchboxen: Direkt in der Box aufwärmen – der Käse wird wieder schön weich."
+          "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+          "Zwiebel und Knoblauch hacken, in Olivenöl 4 Minuten andünsten und Basis-Sugo dazugeben, 5 Minuten köcheln lassen.",
+          "Rigatoni in Salzwasser 3 Minuten kürzer als auf der Packung angegeben kochen und abgiessen.",
+          "Rigatoni mit der Sauce und dem gezupften Basilikum mischen und in eine Gratinform füllen.",
+          "Mozzarella in Stücke reissen, mit Grana Padano darüber verteilen.",
+          "Im Ofen 25 Minuten überbacken, bis der Käse goldbraun ist.",
+          "Tipp für die Lunchboxen: Portionen in der Form auskühlen lassen und direkt schneiden, so bleiben sie schön fest."
         ]
       },
       {
-        "id": "gemuese-lasagne",
-        "name": "Gemüselasagne mit Linsen-Bolognese und Ricottacreme",
+        "id": "carbonara-bresaola",
+        "name": "Spaghetti carbonara mit Bresaola und Champignons",
+        "tags": [
+          "italienisch",
+          "rind",
+          "schnell"
+        ],
+        "time": "25 Min.",
+        "minutes": 25,
+        "protein": 34,
+        "kcal": 700,
+        "items": [
+          [
+            "spaghetti",
+            480
+          ],
+          [
+            "bresaola",
+            80
+          ],
+          [
+            "champignons",
+            250
+          ],
+          [
+            "eier",
+            3
+          ],
+          [
+            "grana",
+            1
+          ],
+          [
+            "knoblauch",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "480 g Spaghetti",
+          "80 g Bresaola",
+          "250 g Champignons",
+          "3 Eier",
+          "120 g Grana Padano, gerieben",
+          "1 Knoblauchzehe",
+          "1 EL Olivenöl",
+          "Salz, viel Pfeffer"
+        ],
+        "steps": [
+          "Salzwasser aufkochen. Bresaola in Streifen schneiden und Champignons vierteln.",
+          "Eier mit Grana Padano und reichlich Pfeffer in einer Schüssel verquirlen.",
+          "Champignons in Olivenöl 6 Minuten kräftig anbraten, Knoblauch fein hacken und kurz mitbraten, Bresaola zuletzt 1 Minute mitbraten.",
+          "Spaghetti nach Packungsangabe kochen, ein Tässchen Kochwasser aufbewahren und abgiessen.",
+          "Pfanne vom Herd nehmen, Spaghetti dazugeben und die Eiermischung mit einem Schuss Kochwasser rasch unterrühren, bis eine cremige Sauce entsteht.",
+          "Sofort servieren.",
+          "Tipp für die Lunchboxen: Am nächsten Tag mit einem Schuss Wasser in der Pfanne aufwärmen, nicht in der Mikrowelle kochen."
+        ],
+        "note": "Die Carbonara wird mit Bresaola vom Rind statt mit der klassischen Zutat gemacht."
+      },
+      {
+        "id": "pilzrisotto",
+        "name": "Pilzrisotto mit Grana Padano",
         "tags": [
           "italienisch",
           "vegetarisch"
         ],
-        "time": "40 Min. + 40 Min. Ofen",
+        "time": "40 Min.",
+        "minutes": 40,
+        "protein": 22,
+        "kcal": 690,
+        "items": [
+          [
+            "risottoreis",
+            320
+          ],
+          [
+            "champignons",
+            500
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            1
+          ],
+          [
+            "grana",
+            1
+          ],
+          [
+            "peterli",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Butter",
+          "Gemüsebouillon",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "320 g Risottoreis",
+          "500 g Champignons",
+          "1 Zwiebel",
+          "1 Knoblauchzehe",
+          "120 g Grana Padano, gerieben",
+          "1 Topf Peterli",
+          "1,2 Liter Gemüsebouillon",
+          "2 EL Olivenöl",
+          "1 EL Butter",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Gemüsebouillon erhitzen und warm halten. Champignons in Scheiben schneiden, Zwiebel und Knoblauch fein hacken.",
+          "Champignons in einer Pfanne in Olivenöl 8 Minuten kräftig anbraten und beiseitestellen.",
+          "Zwiebel in Butter 3 Minuten glasig dünsten, Knoblauch und Risottoreis zugeben und 2 Minuten unter Rühren anrösten.",
+          "Nach und nach Gemüsebouillon schöpfkellenweise dazugeben und 18 Minuten unter häufigem Rühren garen.",
+          "Pilze unterheben und Grana Padano einrühren, mit Salz und Pfeffer abschmecken.",
+          "Peterli hacken und darüberstreuen.",
+          "Tipp für die Lunchboxen: Risotto mit einem Schuss Wasser aufwärmen, dann wird er wieder cremig."
+        ]
+      },
+      {
+        "id": "pesto-pasta-kartoffeln",
+        "name": "Pasta alla Genovese mit Kartoffeln und Bohnen",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "25 Min.",
+        "minutes": 25,
+        "protein": 24,
+        "kcal": 690,
+        "items": [
+          [
+            "fusilli",
+            400
+          ],
+          [
+            "kartoffeln",
+            400
+          ],
+          [
+            "gruenebohnen",
+            300
+          ],
+          [
+            "pesto",
+            2
+          ],
+          [
+            "grana",
+            0.5
+          ]
+        ],
+        "pantry": [
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "400 g Fusilli",
+          "400 g Kartoffeln",
+          "300 g grüne Bohnen, tiefgekühlt",
+          "2 Gläser Pesto alla Genovese",
+          "60 g Grana Padano, gerieben",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Kartoffeln schälen und in kleine Würfel von 1 cm schneiden.",
+          "Salzwasser aufkochen und die Kartoffeln 5 Minuten kochen.",
+          "Fusilli ins gleiche Wasser geben und nach Packungsangabe kochen, die grünen Bohnen in den letzten 4 Minuten mitgaren.",
+          "Ein Tässchen Kochwasser aufbewahren, alles abgiessen.",
+          "Zurück in den Topf geben, Pesto und einen Schuss Kochwasser unterrühren.",
+          "Mit Grana Padano, Salz und Pfeffer abschmecken.",
+          "Tipp für die Lunchboxen: Schmeckt auch kalt als Pastasalat, einfach mit etwas Olivenöl auffrischen."
+        ]
+      },
+      {
+        "id": "parmigiana",
+        "name": "Parmigiana di melanzane",
+        "tags": [
+          "italienisch",
+          "vegetarisch"
+        ],
+        "time": "25 Min. + 50 Min. Ofen",
+        "minutes": 75,
+        "protein": 28,
+        "kcal": 700,
+        "items": [
+          [
+            "aubergine",
+            4
+          ],
+          [
+            "sugo",
+            2
+          ],
+          [
+            "mozzarella",
+            2
+          ],
+          [
+            "grana",
+            1
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "basilikum",
+            1
+          ],
+          [
+            "brot",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "4 Auberginen",
+          "2 Gläser Basis-Sugo",
+          "300 g Mozzarella",
+          "120 g Grana Padano, gerieben",
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "1 Topf Basilikum",
+          "1 Ruchbrot",
+          "4 EL Olivenöl",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Auberginen in 1 cm dicke Scheiben schneiden, auf zwei Blechen mit Olivenöl und Salz mischen und 20 Minuten backen, bis sie weich sind.",
+          "Zwiebel und Knoblauch hacken, in etwas Olivenöl andünsten, Basis-Sugo dazugeben und 8 Minuten köcheln lassen.",
+          "Mozzarella in Scheiben schneiden.",
+          "Eine Auflaufform abwechselnd mit Tomatensauce, Auberginen, Mozzarella, Basilikum und Grana Padano schichten, mit Sauce und Käse abschliessen.",
+          "Im Ofen 30 Minuten backen, bis die Oberfläche goldbraun und blubbernd ist.",
+          "10 Minuten ruhen lassen, dann in Stücke schneiden. Ruchbrot dazu servieren.",
+          "Tipp für die Lunchboxen: Kalt oder aufgewärmt gleichermassen gut, das Brot separat einpacken."
+        ]
+      },
+      {
+        "id": "lasagne-classica",
+        "name": "Lasagne al forno mit Rindshack",
+        "tags": [
+          "italienisch",
+          "rind"
+        ],
+        "time": "35 Min. + 45 Min. Ofen",
         "minutes": 80,
-        "protein": 46,
-        "kcal": 835,
+        "protein": 42,
+        "kcal": 840,
         "items": [
           [
             "lasagne",
             250
           ],
           [
-            "rotelinsen",
-            200
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "zucchetti",
-            500
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "agnesi",
-            1
-          ],
-          [
-            "tomatendose",
-            1
-          ],
-          [
-            "ricotta",
-            250
-          ],
-          [
-            "magerquark",
-            250
-          ],
-          [
-            "mozzarella",
-            1
-          ],
-          [
-            "grana",
-            0.33
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Oregano",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "250 g Lasagneblätter",
-          "200 g rote Linsen",
-          "2 Rüebli",
-          "500 g Zucchetti",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 Glas Tomatensauce (400 g)",
-          "1 Dose gehackte Tomaten (400 g)",
-          "250 g Ricotta",
-          "250 g Magerquark",
-          "1 Mozzarella (150 g)",
-          "40 g Grana Padano gerieben",
-          "2 EL Olivenöl",
-          "Oregano, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Zwiebel, Knoblauch und Rüebli fein hacken, Zucchetti in kleine Würfel schneiden. Rote Linsen abspülen.",
-          "Olivenöl in einem Topf erhitzen und das Gemüse 6 Minuten andünsten. Linsen, Tomatensauce, Tomaten, Oregano und ein Glas Wasser dazugeben und 15 Minuten köcheln. Salzen und pfeffern.",
-          "Ricotta mit Magerquark, der Hälfte des Grana Padano, Salz und Pfeffer glatt rühren. Ist die Creme zu dick, etwas Wasser beigeben.",
-          "Ofen auf 200 °C vorheizen. In einer Gratinform abwechselnd Linsen-Bolognese, Lasagneblätter und Ricottacreme schichten und mit Bolognese abschliessen.",
-          "Mozzarella zerzupfen und zusammen mit dem restlichen Grana Padano darauf verteilen.",
-          "Mit Alufolie zugedeckt 25 Minuten backen, dann offen weitere 15 Minuten, bis die Oberfläche goldbraun ist.",
-          "Vor dem Anschneiden 10 Minuten ruhen lassen.",
-          "Für die Lunchboxen: Lasagne lässt sich gut portionieren und schmeckt aufgewärmt sogar noch besser."
-        ]
-      },
-      {
-        "id": "poulet-reispfanne",
-        "name": "Poulet-Reispfanne mit Pimientos de Padrón und Erbsen",
-        "tags": [
-          "poulet"
-        ],
-        "time": "40 Min.",
-        "minutes": 40,
-        "protein": 39,
-        "kcal": 710,
-        "items": [
-          [
-            "pouletschenkel",
-            600
-          ],
-          [
-            "risottoreis",
-            300
-          ],
-          [
-            "padron",
-            200
-          ],
-          [
-            "erbsen",
-            300
-          ],
-          [
-            "peperoni",
-            1
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "tomatendose",
-            1
-          ],
-          [
-            "zitronen",
-            1
-          ]
-        ],
-        "pantry": [
-          "Hühnerbouillon",
-          "geräuchertes Paprikapulver",
-          "Safran oder Kurkuma",
-          "Olivenöl",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "600 g Poulet-Oberschenkel",
-          "300 g Risottoreis",
-          "200 g Pimientos de Padrón",
-          "300 g tiefgekühlte Erbsen",
-          "1 Peperoni",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 Dose gehackte Tomaten (400 g)",
-          "8 dl Hühnerbouillon",
-          "1 Zitrone",
-          "2 TL geräuchertes Paprikapulver",
-          "1 Prise Safran oder Kurkuma",
-          "3 EL Olivenöl",
-          "Salz, Pfeffer"
-        ],
-        "steps": [
-          "Poulet-Oberschenkel in mundgerechte Stücke schneiden (Knochen und Haut wenn nötig entfernen), salzen und mit der Hälfte des Paprikapulvers würzen.",
-          "Zwiebel und Knoblauch hacken, Peperoni in Streifen schneiden.",
-          "Olivenöl in einer grossen, weiten Pfanne erhitzen und das Poulet 6 Minuten goldbraun anbraten. Zwiebel, Knoblauch und Peperoni 3 Minuten mitbraten.",
-          "Risottoreis, restliches Paprikapulver und Safran einrühren, Tomaten und heisse Hühnerbouillon dazugiessen.",
-          "Ohne Rühren bei kleiner Hitze 18 Minuten köcheln. Nach 10 Minuten die Erbsen darüberstreuen.",
-          "Pimientos de Padrón in einer kleinen Pfanne in wenig Öl 4 Minuten braten, bis sie Blasen werfen, und mit grobem Salz bestreuen.",
-          "Reispfanne mit den Pimientos und Schnitzen der Zitrone servieren.",
-          "Für die Lunchboxen: Mit einem Spritzer Wasser aufwärmen. Schmeckt auch lauwarm."
-        ],
-        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
-        "prep": [
-          {
-            "daysBefore": 1,
-            "text": "Poulet-Oberschenkel aus dem Tiefkühler in den Kühlschrank legen"
-          }
-        ]
-      },
-      {
-        "id": "kichererbsen-wraps",
-        "name": "Knusprige Kichererbsen-Wraps mit Kräuter-Quark",
-        "tags": [
-          "vegetarisch",
-          "schnell"
-        ],
-        "time": "20 Min.",
-        "minutes": 20,
-        "protein": 32,
-        "kcal": 690,
-        "items": [
-          [
-            "wraps",
-            8
-          ],
-          [
-            "kichererbsen",
-            2
-          ],
-          [
-            "magerquark",
-            250
-          ],
-          [
-            "cottage",
-            200
-          ],
-          [
-            "cherry",
-            250
-          ],
-          [
-            "ruebli",
-            2
-          ],
-          [
-            "kraeuter",
-            0.5
-          ],
-          [
-            "zitronen",
-            1
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Paprikapulver",
-          "Kreuzkümmel",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "8 Weizentortillas",
-          "2 Dosen Kichererbsen",
-          "250 g Magerquark",
-          "200 g Cottage Cheese",
-          "250 g Cherrytomaten",
-          "2 Rüebli",
-          "½ Topf Peterli",
-          "1 Zitrone",
-          "2 EL Olivenöl",
-          "1 TL Paprikapulver",
-          "1 TL Kreuzkümmel",
-          "Salz, Pfeffer"
-        ],
-        "steps": [
-          "Kichererbsen abspülen und gut trocken tupfen.",
-          "Olivenöl in einer Bratpfanne erhitzen und die Kichererbsen mit Paprikapulver, Kreuzkümmel und Salz 8 Minuten knusprig braten.",
-          "Magerquark mit Cottage Cheese, gehacktem Peterli, abgeriebener Schale und etwas Saft der Zitrone, Salz und Pfeffer verrühren.",
-          "Rüebli grob raffeln, Cherrytomaten vierteln.",
-          "Weizentortillas in einer trockenen Pfanne kurz erwärmen.",
-          "Tortillas mit dem Kräuter-Quark bestreichen, Kichererbsen, Rüebli und Cherrytomaten darauf verteilen und einrollen.",
-          "Für die Lunchboxen: Füllung und Tortillas getrennt einpacken und erst vor dem Essen rollen, dann bleibt alles knusprig."
-        ]
-      },
-      {
-        "id": "spaghetti-broccoli-bohnen",
-        "name": "Spaghetti mit Broccoli, weissen Bohnen und Zitronenbröseln",
-        "tags": [
-          "italienisch",
-          "vegetarisch",
-          "schnell"
-        ],
-        "time": "20 Min.",
-        "minutes": 20,
-        "protein": 30,
-        "kcal": 720,
-        "items": [
-          [
-            "spaghetti",
-            400
-          ],
-          [
-            "broccoli",
-            800
-          ],
-          [
-            "bohnen",
-            1
-          ],
-          [
-            "knoblauch",
-            3
-          ],
-          [
-            "zitronen",
-            1
-          ],
-          [
-            "grana",
-            0.67
-          ]
-        ],
-        "pantry": [
-          "Paniermehl",
-          "Olivenöl",
-          "Chili",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "400 g Spaghetti",
-          "800 g Broccoli",
-          "1 Dose weisse Bohnen",
-          "3 Knoblauchzehen",
-          "1 Zitrone",
-          "80 g Grana Padano gerieben",
-          "4 EL Paniermehl",
-          "4 EL Olivenöl",
-          "Chili, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Broccoli in kleine Röschen teilen, den Strunk schälen und würfeln.",
-          "Spaghetti in reichlich Salzwasser kochen, 4 Minuten vor Ende den Broccoli dazugeben. Eine Tasse Kochwasser aufheben, dann abgiessen.",
-          "Inzwischen Paniermehl in einer Pfanne in etwas Olivenöl goldbraun rösten, mit abgeriebener Schale der Zitrone mischen und herausnehmen.",
-          "Restliches Öl erhitzen. Knoblauch in Scheiben und Chili 1 Minute andünsten, abgespülte weisse Bohnen 2 Minuten mitbraten.",
-          "Spaghetti, Broccoli und etwas Kochwasser dazugeben, gut schwenken und einen Teil des Broccolis zerdrücken, damit eine Sauce entsteht.",
-          "Mit Grana Padano, Saft der Zitrone und Pfeffer abschmecken und mit den Bröseln bestreuen.",
-          "Für die Lunchboxen: Brösel separat einpacken. Die Pasta mit einem Schluck Wasser aufwärmen."
-        ]
-      },
-      {
-        "id": "rind-stroganoff",
-        "name": "Rinds-Stroganoff mit Champignons und Fusilli",
-        "tags": [
-          "rind",
-          "schnell"
-        ],
-        "time": "25 Min.",
-        "minutes": 25,
-        "protein": 43,
-        "kcal": 660,
-        "items": [
-          [
-            "rindchinoise",
-            400
-          ],
-          [
-            "champignons",
-            500
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "fusilli",
-            400
-          ],
-          [
-            "philadelphia",
-            200
-          ],
-          [
-            "kraeuter",
-            0.5
-          ]
-        ],
-        "pantry": [
-          "Gemüsebouillon",
-          "Paprikapulver",
-          "Senf",
-          "Öl",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "400 g Rindfleisch (Fondue Chinoise), tiefgekühlt",
-          "500 g Champignons",
-          "1 Zwiebel",
-          "400 g Fusilli",
-          "200 g Philadelphia Balance",
-          "2 dl Gemüsebouillon",
-          "1 EL Paprikapulver",
-          "1 EL Senf",
-          "½ Topf Peterli",
-          "2 EL Öl",
-          "Salz, Pfeffer"
-        ],
-        "steps": [
-          "Fusilli in reichlich Salzwasser al dente kochen und abgiessen.",
-          "Rindfleisch in feine Streifen schneiden, Champignons in Scheiben und Zwiebel in feine Streifen.",
-          "Öl in einer grossen Bratpfanne stark erhitzen, Rindfleisch portionsweise 1 bis 2 Minuten scharf anbraten, salzen und herausnehmen.",
-          "Champignons und Zwiebel in der gleichen Pfanne 6 Minuten braten, dann Paprikapulver kurz mitrösten.",
-          "Gemüsebouillon, Senf und Philadelphia einrühren und 3 Minuten köcheln lassen.",
-          "Fleisch nur kurz in der Sauce erwärmen, mit Salz und Pfeffer abschmecken und mit Fusilli und gehacktem Peterli servieren.",
-          "Für die Lunchboxen: Fusilli und Stroganoff gemischt einpacken und mit einem Schluck Wasser aufwärmen."
-        ],
-        "note": "Tiefgekühlt einkaufen. Champignons möglichst früh in der Woche verwenden.",
-        "prep": [
-          {
-            "daysBefore": 1,
-            "text": "Rindfleisch (Fondue Chinoise) aus dem Tiefkühler in den Kühlschrank legen"
-          }
-        ]
-      },
-      {
-        "id": "ofen-frittata",
-        "name": "Ofen-Frittata mit Kartoffeln, Zucchetti und Ricotta",
-        "tags": [
-          "italienisch",
-          "vegetarisch"
-        ],
-        "time": "15 Min. + 25 Min. Ofen",
-        "minutes": 40,
-        "protein": 40,
-        "kcal": 730,
-        "items": [
-          [
-            "eier",
-            10
-          ],
-          [
-            "kartoffeln",
-            800
-          ],
-          [
-            "zucchetti",
-            500
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "ricotta",
-            250
-          ],
-          [
-            "grana",
-            0.67
-          ],
-          [
-            "brot",
-            0.5
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Oregano",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "10 Eier",
-          "800 g Kartoffeln",
-          "500 g Zucchetti",
-          "1 Zwiebel",
-          "250 g Ricotta",
-          "80 g Grana Padano gerieben",
-          "½ Ruchbrot",
-          "2 EL Olivenöl",
-          "Oregano, Salz, Pfeffer"
-        ],
-        "steps": [
-          "Ofen auf 200 °C vorheizen. Kartoffeln schälen, in dünne Scheiben schneiden und in Salzwasser 6 Minuten vorkochen, abgiessen.",
-          "Zucchetti grob raffeln, leicht salzen und nach 5 Minuten gut ausdrücken. Zwiebel in feine Streifen schneiden.",
-          "Olivenöl in einer ofenfesten Bratpfanne erhitzen und Zwiebel und Kartoffeln 5 Minuten anbraten. Ohne ofenfeste Pfanne alles danach in eine Gratinform geben.",
-          "Eier mit Ricotta, Grana Padano, Oregano, Salz und Pfeffer verquirlen und die Zucchetti untermischen.",
-          "Eiermasse über die Kartoffeln giessen und 2 Minuten auf dem Herd stocken lassen.",
-          "Im Ofen 20 bis 25 Minuten backen, bis die Frittata fest und goldbraun ist. Mit Ruchbrot servieren.",
-          "Für die Lunchboxen: Kalt in Stücke schneiden – ideal als Sandwich mit Ruchbrot."
-        ]
-      },
-      {
-        "id": "polpette-al-sugo",
-        "name": "Polpette al sugo mit Kartoffelstock und Broccoli",
-        "tags": [
-          "italienisch",
-          "rind"
-        ],
-        "time": "30 Min. + 30 Min. Köcheln",
-        "minutes": 60,
-        "protein": 43,
-        "kcal": 835,
-        "items": [
-          [
             "rinderhack",
             500
           ],
           [
-            "eier",
-            1
-          ],
-          [
-            "grana",
-            0.33
-          ],
-          [
-            "agnesi",
+            "tomatendose",
             2
           ],
           [
@@ -2194,56 +1308,60 @@ const WOCHEN = [
             1
           ],
           [
+            "ruebli",
+            2
+          ],
+          [
             "knoblauch",
+            2
+          ],
+          [
+            "milch",
             1
           ],
           [
-            "kartoffeln",
-            1000
+            "mehl",
+            50
           ],
           [
-            "broccoli",
-            500
+            "grana",
+            1
           ],
           [
-            "kraeuter",
-            0.5
+            "mozzarella",
+            1
           ]
         ],
         "pantry": [
-          "Paniermehl",
-          "Milch",
-          "Butter",
           "Olivenöl",
-          "Muskat",
+          "Butter",
           "Salz",
-          "Pfeffer"
+          "Pfeffer",
+          "Muskat"
         ],
         "ingredients": [
+          "250 g Lasagneblätter",
           "500 g Rindshackfleisch",
-          "1 Ei",
-          "4 EL Paniermehl",
-          "40 g Grana Padano gerieben",
-          "2 Gläser Tomatensauce (800 g)",
+          "2 Dosen gehackte Tomaten",
           "1 Zwiebel",
-          "1 Knoblauchzehe",
-          "1000 g Kartoffeln",
-          "2 dl Milch",
-          "1 EL Butter",
-          "500 g Broccoli",
-          "½ Topf Peterli",
+          "2 Rüebli",
+          "2 Knoblauchzehen",
+          "1 Liter Vollmilch",
+          "50 g Weissmehl",
+          "50 g Butter",
+          "120 g Grana Padano, gerieben",
+          "150 g Mozzarella",
           "2 EL Olivenöl",
-          "Muskat, Salz, Pfeffer"
+          "Salz, Pfeffer, Muskat"
         ],
         "steps": [
-          "Zwiebel und Knoblauch fein hacken. Die Hälfte davon mit Rindshackfleisch, Ei, Paniermehl, Grana Padano, gehacktem Peterli, Salz und Pfeffer gut vermengen.",
-          "Mit nassen Händen walnussgrosse Polpette formen.",
-          "Olivenöl in einem weiten Topf erhitzen und die Polpette rundum 6 Minuten anbraten, dann herausnehmen.",
-          "Restliche Zwiebel und Knoblauch im Topf 2 Minuten andünsten, Tomatensauce und einen Schluck Wasser dazugeben. Polpette hineinlegen und zugedeckt 25 Minuten sanft köcheln.",
-          "Inzwischen Kartoffeln schälen, in Stücke schneiden und in Salzwasser 20 Minuten weich kochen.",
-          "Kartoffeln abgiessen und mit Milch und Butter zu Stock stampfen, mit Muskat und Salz würzen.",
-          "Broccoli in Röschen teilen, 5 Minuten in Salzwasser garen und alles zusammen servieren.",
-          "Für die Lunchboxen: Polpette mit Sauce auf den Kartoffelstock geben und zusammen aufwärmen."
+          "Zwiebel, Rüebli und Knoblauch fein hacken und in Olivenöl 6 Minuten andünsten.",
+          "Rindshackfleisch dazugeben, krümelig anbraten, dann gehackte Tomaten zufügen und 20 Minuten köcheln lassen, mit Salz und Pfeffer würzen.",
+          "Für die Béchamel Butter schmelzen, Weissmehl 1 Minute einrühren, die Vollmilch langsam einrühren und 6 Minuten köcheln, bis sie cremig ist. Mit Salz, Pfeffer und Muskat abschmecken.",
+          "Ofen auf 190 °C Ober-/Unterhitze vorheizen.",
+          "Eine Form mit Sauce, Lasagneblättern und Béchamel schichten, ein paar Mal wiederholen und mit Béchamel, Grana Padano und zerzupftem Mozzarella abschliessen.",
+          "35 bis 40 Minuten backen, bis die Oberfläche goldbraun ist, dann 10 Minuten ruhen lassen.",
+          "Tipp für die Lunchboxen: Am nächsten Tag lässt sich die Lasagne in festen Stücken schneiden und aufwärmen."
         ],
         "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
         "prep": [
@@ -2254,161 +1372,207 @@ const WOCHEN = [
         ]
       },
       {
-        "id": "minestrone",
-        "name": "Minestrone mit weissen Bohnen und Penne",
+        "id": "pizza-margherita",
+        "name": "Blechpizza Margherita mit Rucola",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "10 Min. + 15 Min. Ofen",
+        "minutes": 25,
+        "protein": 28,
+        "kcal": 700,
+        "items": [
+          [
+            "pizzateig",
+            2
+          ],
+          [
+            "sugo",
+            1
+          ],
+          [
+            "mozzarella",
+            3
+          ],
+          [
+            "cherry",
+            250
+          ],
+          [
+            "basilikum",
+            1
+          ],
+          [
+            "rucola",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Oregano"
+        ],
+        "ingredients": [
+          "2 Pizzateige, ausgewalzt",
+          "1 Glas Basis-Sugo",
+          "450 g Mozzarella",
+          "250 g Cherrytomaten",
+          "1 Topf Basilikum",
+          "100 g Rucola",
+          "2 EL Olivenöl",
+          "Salz, Oregano"
+        ],
+        "steps": [
+          "Ofen auf 230 °C Ober-/Unterhitze vorheizen. Pizzateige samt Backpapier auf zwei Bleche legen.",
+          "Basis-Sugo mit Oregano und Salz würzen und dünn auf den Teigen verstreichen, dabei einen Rand frei lassen.",
+          "Mozzarella in Stücke reissen, Cherrytomaten halbieren und beides auf den Pizzen verteilen.",
+          "Mit etwas Olivenöl beträufeln und 12 bis 15 Minuten backen, bis der Rand goldbraun ist.",
+          "Basilikum zupfen und Rucola darüberstreuen.",
+          "Sofort servieren.",
+          "Tipp für die Lunchboxen: Pizza kalt in Stücken mitnehmen, den Rucola separat einpacken."
+        ]
+      },
+      {
+        "id": "cannelloni-spinat-ricotta",
+        "name": "Cannelloni-Röllchen mit Spinat und Ricotta",
         "tags": [
           "italienisch",
           "vegetarisch"
         ],
-        "time": "35 Min.",
-        "minutes": 35,
-        "protein": 25,
-        "kcal": 590,
+        "time": "30 Min. + 30 Min. Ofen",
+        "minutes": 60,
+        "protein": 26,
+        "kcal": 650,
         "items": [
           [
-            "weisskabis",
-            400
+            "lasagne",
+            250
           ],
           [
-            "karotten",
+            "spinat",
+            600
+          ],
+          [
+            "ricotta",
+            500
+          ],
+          [
+            "sugo",
             2
           ],
           [
-            "lauch47",
-            200
+            "mozzarella",
+            1
+          ],
+          [
+            "grana",
+            0.5
+          ],
+          [
+            "knoblauch",
+            1
+          ],
+          [
+            "zwiebeln",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Pfeffer",
+          "Muskat"
+        ],
+        "ingredients": [
+          "250 g Lasagneblätter",
+          "600 g Blattspinat, tiefgekühlt",
+          "500 g Ricotta",
+          "2 Gläser Basis-Sugo",
+          "150 g Mozzarella",
+          "60 g Grana Padano, gerieben",
+          "1 Knoblauchzehe",
+          "1 Zwiebel",
+          "2 EL Olivenöl",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "steps": [
+          "Blattspinat auftauen lassen und gut ausdrücken. Zwiebel und Knoblauch hacken und in Olivenöl 4 Minuten andünsten, Spinat 3 Minuten mitbraten.",
+          "Ricotta und die Hälfte des Grana Padano unterrühren, mit Salz, Pfeffer und Muskat würzen.",
+          "Lasagneblätter 2 Minuten in Salzwasser vorkochen, abtropfen und flach auslegen.",
+          "Etwas Füllung auf jedes Blatt streichen und aufrollen.",
+          "Basis-Sugo in einer Form verstreichen, die Röllchen mit der Naht nach unten hineinlegen, mit Mozzarella und restlichem Grana Padano bestreuen.",
+          "Bei 190 °C 30 Minuten backen, bis es goldbraun ist.",
+          "Tipp für die Lunchboxen: Röllchen lassen sich gut kalt oder aufgewärmt essen."
+        ]
+      },
+      {
+        "id": "tortelloni-tomaten",
+        "name": "Tortelloni mit Cherrytomaten und Basilikum",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "20 Min.",
+        "minutes": 20,
+        "protein": 28,
+        "kcal": 760,
+        "items": [
+          [
+            "tortelloni",
+            750
+          ],
+          [
+            "sugo",
+            1
+          ],
+          [
+            "cherry",
+            250
+          ],
+          [
+            "basilikum",
+            1
           ],
           [
             "zwiebeln",
             1
           ],
           [
-            "knoblauch",
-            2
-          ],
-          [
-            "tomaten",
-            2
-          ],
-          [
-            "bohnen",
-            2
-          ],
-          [
-            "penne",
-            200
-          ],
-          [
-            "gruyere",
-            1
-          ],
-          [
-            "peterli",
+            "grana",
             0.5
           ]
         ],
         "pantry": [
-          "Gemüsebouillon",
           "Olivenöl",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "400 g Weisskabis",
-          "2 Karotten",
-          "200 g Lauch",
-          "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "2 Dosen gehackte Tomaten (460 g)",
-          "2 Dosen weisse Bohnen",
-          "200 g Penne",
-          "1,5 l Gemüsebouillon",
-          "2 EL Olivenöl",
-          "130 g Gruyère Reibkäse",
-          "Peterli, Pfeffer"
-        ],
-        "steps": [
-          "Zwiebel und Knoblauch hacken. Karotten in kleine Würfel, Lauch in Ringe und Kabis in Streifen schneiden.",
-          "Öl in einem grossen Topf erhitzen. Zwiebel, Knoblauch, Karotten und Lauch 5 Minuten andünsten.",
-          "Kabis, Tomaten und Bouillon dazugeben, aufkochen und zugedeckt 10 Minuten köcheln.",
-          "Bohnen in einem Sieb abspülen. Zusammen mit den Penne in die Suppe geben.",
-          "Weitere 10 bis 12 Minuten köcheln, bis die Penne gar sind. Ab und zu umrühren, damit nichts ansetzt.",
-          "Mit Pfeffer abschmecken. Mit Gruyère und gehacktem Peterli servieren.",
-          "Für die Lunchboxen: Die Suppe dickt über Nacht ein. Beim Aufwärmen einen Schluck Wasser dazugeben."
-        ]
-      },
-      {
-        "id": "linsen-bolognese",
-        "name": "Linsen-Bolognese mit Penne",
-        "tags": [
-          "italienisch",
-          "vegetarisch"
-        ],
-        "time": "35 Min.",
-        "minutes": 35,
-        "protein": 38,
-        "kcal": 875,
-        "items": [
-          [
-            "linsen",
-            250
-          ],
-          [
-            "tomaten",
-            3
-          ],
-          [
-            "karotten",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            2
-          ],
-          [
-            "penne",
-            500
-          ],
-          [
-            "gruyere",
-            1
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Gemüsebouillon",
-          "Oregano",
           "Salz",
           "Pfeffer"
         ],
         "ingredients": [
-          "250 g rote Linsen",
-          "3 Dosen gehackte Tomaten (690 g)",
-          "2 Karotten",
+          "750 g Tortelloni Ricotta & Spinat",
+          "1 Glas Basis-Sugo",
+          "250 g Cherrytomaten",
+          "1 Topf Basilikum",
           "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "500 ml Gemüsebouillon",
-          "500 g Penne",
+          "60 g Grana Padano, gerieben",
           "2 EL Olivenöl",
-          "1 TL Oregano",
-          "130 g Gruyère Reibkäse",
           "Salz, Pfeffer"
         ],
         "steps": [
-          "Zwiebel, Knoblauch und Karotten fein hacken.",
-          "Olivenöl in einem Topf erhitzen, Gemüse 5 Minuten andünsten.",
-          "Linsen in einem Sieb abspülen. Mit Tomaten, Bouillon und Oregano dazugeben.",
-          "Aufkochen und 20 Minuten köcheln, bis die Linsen weich sind. Ab und zu umrühren.",
-          "Gleichzeitig Penne in Salzwasser nach Packungsangabe kochen und abgiessen.",
-          "Sauce mit Salz und Pfeffer abschmecken, mit den Penne mischen.",
-          "Mit Gruyère bestreuen. Die Sauce lässt sich gut einfrieren."
+          "Zwiebel hacken und in Olivenöl 3 Minuten andünsten.",
+          "Cherrytomaten halbieren, zur Zwiebel geben und 5 Minuten braten, bis sie weich werden.",
+          "Basis-Sugo dazugeben und 5 Minuten leise köcheln lassen.",
+          "Tortelloni in Salzwasser nach Packungsangabe garen und abgiessen.",
+          "Tortelloni mit der Sauce vermengen, Basilikum zupfen und mit Grana Padano darüberstreuen.",
+          "Mit Salz und Pfeffer abschmecken.",
+          "Tipp für die Lunchboxen: Mit etwas mehr Sauce einpacken, damit nichts austrocknet."
         ]
       },
       {
-        "id": "pasta-ceci",
-        "name": "Pasta e ceci (Penne mit Kichererbsen)",
+        "id": "gnocchi-kuerbis-salbei",
+        "name": "Gnocchi mit Butternut und Salbei",
         "tags": [
           "italienisch",
           "vegetarisch",
@@ -2416,23 +1580,86 @@ const WOCHEN = [
         ],
         "time": "25 Min.",
         "minutes": 25,
-        "protein": 30,
-        "kcal": 770,
+        "protein": 22,
+        "kcal": 650,
         "items": [
           [
-            "penne",
-            400
+            "gnocchi",
+            800
           ],
           [
-            "kichererbsen",
-            2
+            "kuerbis",
+            600
           ],
           [
-            "tomaten",
-            2
+            "salbei",
+            1
           ],
           [
             "zwiebeln",
+            1
+          ],
+          [
+            "grana",
+            0.5
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Butter",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "800 g Gnocchi",
+          "600 g Butternut-Kürbis",
+          "1 Topf Salbei",
+          "1 Zwiebel",
+          "60 g Grana Padano, gerieben",
+          "2 EL Olivenöl",
+          "2 EL Butter",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Butternut schälen und in kleine Würfel von 1 cm schneiden, Zwiebel hacken.",
+          "Olivenöl erhitzen und Butternut mit Zwiebel 10 Minuten bei mittlerer Hitze braten, bis er weich ist.",
+          "Gnocchi nach Packungsangabe in Salzwasser garen, bis sie oben schwimmen, und abgiessen.",
+          "In einer zweiten Pfanne die Butter schäumen lassen und die Salbeiblätter 1 Minute darin knusprig braten.",
+          "Gnocchi zum Butternut geben, mit Salbeibutter übergiessen und kurz schwenken.",
+          "Mit Grana Padano, Salz und Pfeffer abschmecken.",
+          "Tipp für die Lunchboxen: Gnocchi in einer Pfanne mit etwas Butter kurz aufbraten, das gibt Röstaromen."
+        ]
+      },
+      {
+        "id": "dorade-ofen",
+        "name": "Dorade aus dem Ofen mit Kartoffeln, Oliven und Cherrytomaten",
+        "tags": [
+          "italienisch",
+          "fisch"
+        ],
+        "time": "10 Min. + 30 Min. Ofen",
+        "minutes": 40,
+        "protein": 33,
+        "kcal": 560,
+        "items": [
+          [
+            "dorade",
+            500
+          ],
+          [
+            "patatli",
+            1200
+          ],
+          [
+            "cherry",
+            500
+          ],
+          [
+            "oliven",
+            150
+          ],
+          [
+            "zitronen",
             1
           ],
           [
@@ -2440,7 +1667,437 @@ const WOCHEN = [
             2
           ],
           [
-            "karotten",
+            "peterli",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "500 g Dorade-Filets, aufgetaut",
+          "1,2 kg Patatli",
+          "500 g Cherrytomaten",
+          "150 g schwarze Oliven, entsteint",
+          "1 Zitrone",
+          "2 Knoblauchzehen",
+          "1 Topf Peterli",
+          "4 EL Olivenöl",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Patatli halbieren, mit Olivenöl, Salz und Pfeffer mischen und auf einem Blech 15 Minuten vorbacken.",
+          "Cherrytomaten halbieren, Oliven abtropfen und Knoblauch in Scheiben schneiden.",
+          "Tomaten, Oliven und Knoblauch zu den Kartoffeln geben und gut mischen.",
+          "Dorade-Filets trockentupfen, salzen und mit der Hautseite nach oben auf das Gemüse legen.",
+          "Mit Zitronensaft und etwas Olivenöl beträufeln und weitere 12 bis 15 Minuten backen, bis der Fisch gar ist.",
+          "Peterli hacken und darüberstreuen.",
+          "Tipp für die Lunchboxen: Fisch am nächsten Tag nur kurz erwärmen oder kalt zu den Kartoffeln essen."
+        ],
+        "note": "Dorade tiefgekühlt einkaufen, so hält sie bis zum Kochen.",
+        "prep": [
+          {
+            "daysBefore": 1,
+            "text": "Dorade-Filets aus dem Tiefkühler in den Kühlschrank legen"
+          }
+        ]
+      },
+      {
+        "id": "crevetten-zucchetti-pasta",
+        "name": "Spaghetti mit Crevetten, Zucchetti und Zitrone",
+        "tags": [
+          "italienisch",
+          "fisch",
+          "schnell"
+        ],
+        "time": "20 Min.",
+        "minutes": 20,
+        "protein": 32,
+        "kcal": 640,
+        "items": [
+          [
+            "crevetten",
+            300
+          ],
+          [
+            "spaghetti",
+            400
+          ],
+          [
+            "zucchetti",
+            500
+          ],
+          [
+            "knoblauch",
+            3
+          ],
+          [
+            "zitronen",
+            1
+          ],
+          [
+            "peterli",
+            1
+          ],
+          [
+            "cherry",
+            250
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Chiliflocken"
+        ],
+        "ingredients": [
+          "300 g Crevetten, aufgetaut",
+          "400 g Spaghetti",
+          "500 g Zucchetti",
+          "3 Knoblauchzehen",
+          "1 Zitrone",
+          "1 Topf Peterli",
+          "250 g Cherrytomaten",
+          "3 EL Olivenöl",
+          "Salz, Chiliflocken"
+        ],
+        "steps": [
+          "Spaghetti in Salzwasser nach Packungsangabe kochen und ein Tässchen Kochwasser aufbewahren.",
+          "Zucchetti in Halbmonde schneiden, Knoblauch hacken und Cherrytomaten halbieren.",
+          "Olivenöl erhitzen und die Zucchetti 5 Minuten kräftig anbraten, Cherrytomaten zugeben und 3 Minuten weiterbraten.",
+          "Knoblauch, Chiliflocken und Crevetten zugeben und 3 Minuten braten, bis die Crevetten rosa sind.",
+          "Spaghetti dazugeben, mit Zitronensaft und einem Schuss Kochwasser schwenken.",
+          "Peterli hacken und darüberstreuen.",
+          "Tipp für die Lunchboxen: Crevetten nicht nochmals lange erhitzen, sonst werden sie zäh. Kalt als Pastasalat ist es auch gut."
+        ],
+        "prep": [
+          {
+            "daysBefore": 0,
+            "text": "Crevetten am Morgen im Kühlschrank auftauen"
+          }
+        ]
+      },
+      {
+        "id": "poulet-milanese",
+        "name": "Pouletschnitzel Milanese mit Ofenkartoffeln und Rucola",
+        "tags": [
+          "italienisch",
+          "poulet"
+        ],
+        "time": "40 Min.",
+        "minutes": 40,
+        "protein": 48,
+        "kcal": 780,
+        "items": [
+          [
+            "pouletbrust",
+            500
+          ],
+          [
+            "eier",
+            2
+          ],
+          [
+            "paniermehl",
+            150
+          ],
+          [
+            "mehl",
+            50
+          ],
+          [
+            "zitronen",
+            1
+          ],
+          [
+            "rucola",
+            1
+          ],
+          [
+            "cherry",
+            250
+          ],
+          [
+            "patatli",
+            600
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz",
+          "Pfeffer",
+          "Balsamico"
+        ],
+        "ingredients": [
+          "500 g Pouletbrust-Schnitzel",
+          "2 Eier",
+          "150 g Paniermehl",
+          "50 g Weissmehl",
+          "1 Zitrone",
+          "100 g Rucola",
+          "250 g Cherrytomaten",
+          "600 g Patatli",
+          "5 EL Olivenöl",
+          "Salz, Pfeffer, Balsamico"
+        ],
+        "steps": [
+          "Ofen auf 220 °C vorheizen. Patatli halbieren, mit Olivenöl und Salz mischen und 30 Minuten backen.",
+          "Pouletbrust-Schnitzel zwischen Backpapier flach klopfen und salzen.",
+          "Weissmehl, verquirlte Eier und Paniermehl in drei flache Teller geben und die Schnitzel nacheinander darin wenden.",
+          "Olivenöl in einer Pfanne erhitzen und die Schnitzel pro Seite 4 Minuten goldbraun braten.",
+          "Cherrytomaten halbieren und mit Rucola, Balsamico und etwas Olivenöl mischen.",
+          "Schnitzel mit Zitronenschnitzen, Salat und Ofenkartoffeln servieren.",
+          "Tipp für die Lunchboxen: Schnitzel schmecken auch kalt, den Salat erst am Mittag anmachen."
+        ],
+        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
+        "prep": [
+          {
+            "daysBefore": 1,
+            "text": "Pouletbrust-Schnitzel aus dem Tiefkühler in den Kühlschrank legen"
+          }
+        ]
+      },
+      {
+        "id": "poulet-zitrone-rahm",
+        "name": "Zitronen-Rahmpoulet mit Broccoli und Reis",
+        "tags": [
+          "poulet",
+          "schnell"
+        ],
+        "time": "25 Min.",
+        "minutes": 25,
+        "protein": 45,
+        "kcal": 760,
+        "items": [
+          [
+            "pouletbrust",
+            500
+          ],
+          [
+            "jasminreis",
+            320
+          ],
+          [
+            "rahm",
+            200
+          ],
+          [
+            "zitronen",
+            1
+          ],
+          [
+            "broccoli",
+            500
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Hühnerbouillon",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "500 g Pouletbrust-Schnitzel",
+          "320 g Jasminreis",
+          "200 g Vollrahm",
+          "1 Zitrone",
+          "500 g Broccoli",
+          "1 Zwiebel",
+          "1 Knoblauchzehe",
+          "2 EL Olivenöl",
+          "150 ml Hühnerbouillon",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Jasminreis nach Packungsangabe kochen. Broccoli in Röschen teilen.",
+          "Pouletbrust-Schnitzel in Streifen schneiden, salzen und in Olivenöl 5 Minuten goldbraun anbraten, dann herausnehmen.",
+          "Zwiebel und Knoblauch hacken und im Bratfett 2 Minuten andünsten, Hühnerbouillon dazugiessen.",
+          "Broccoli zugeben, zugedeckt 5 Minuten garen, dann Vollrahm und Zitronensaft einrühren.",
+          "Poulet zurück in die Pfanne geben und 2 Minuten ziehen lassen, mit Pfeffer abschmecken.",
+          "Mit dem Jasminreis servieren.",
+          "Tipp für die Lunchboxen: Reis und Poulet getrennt einpacken, so wird der Reis nicht matschig."
+        ],
+        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
+        "prep": [
+          {
+            "daysBefore": 1,
+            "text": "Pouletbrust-Schnitzel aus dem Tiefkühler in den Kühlschrank legen"
+          }
+        ]
+      },
+      {
+        "id": "poulet-gemuese-curry",
+        "name": "Poulet-Gemüse-Curry mit Kokosmilch",
+        "tags": [
+          "poulet"
+        ],
+        "time": "35 Min.",
+        "minutes": 35,
+        "protein": 40,
+        "kcal": 780,
+        "items": [
+          [
+            "pouletschenkel",
+            600
+          ],
+          [
+            "kokosmilch",
+            1
+          ],
+          [
+            "currypaste",
+            1
+          ],
+          [
+            "peperoni",
+            2
+          ],
+          [
+            "gemuesemix",
+            400
+          ],
+          [
+            "jasminreis",
+            320
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "ingwer",
+            20
+          ]
+        ],
+        "pantry": [
+          "Öl",
+          "Salz"
+        ],
+        "ingredients": [
+          "600 g Poulet-Oberschenkel",
+          "1 Dose Kokosmilch",
+          "3 EL Rote Currypaste",
+          "2 Peperoni",
+          "400 g Gemüsemischung, tiefgekühlt",
+          "320 g Jasminreis",
+          "1 Zwiebel",
+          "20 g Ingwer",
+          "2 EL Öl",
+          "Salz"
+        ],
+        "steps": [
+          "Jasminreis nach Packungsangabe kochen.",
+          "Poulet-Oberschenkel in Stücke schneiden, Zwiebel hacken, Ingwer fein reiben und Peperoni in Streifen schneiden.",
+          "Öl erhitzen und das Poulet 6 Minuten rundum anbraten, Zwiebel und Ingwer 2 Minuten mitbraten.",
+          "Rote Currypaste einrühren und 1 Minute rösten, dann Kokosmilch dazugiessen.",
+          "Peperoni und Gemüsemischung zugeben und 12 Minuten leise köcheln lassen, bis das Poulet gar ist.",
+          "Mit Salz abschmecken und mit dem Jasminreis servieren.",
+          "Tipp für die Lunchboxen: Curry und Reis zusammen einpacken, beides lässt sich gut aufwärmen."
+        ],
+        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
+        "prep": [
+          {
+            "daysBefore": 1,
+            "text": "Poulet-Oberschenkel aus dem Tiefkühler in den Kühlschrank legen"
+          }
+        ]
+      },
+      {
+        "id": "zwiebel-lauch-quiche",
+        "name": "Lauch-Zwiebel-Quiche mit Gruyère",
+        "tags": [
+          "vegetarisch"
+        ],
+        "time": "15 Min. + 30 Min. Ofen",
+        "minutes": 45,
+        "protein": 24,
+        "kcal": 700,
+        "items": [
+          [
+            "kuchenteig",
+            1
+          ],
+          [
+            "lauch47",
+            500
+          ],
+          [
+            "zwiebeln",
+            2
+          ],
+          [
+            "eier",
+            3
+          ],
+          [
+            "rahm",
+            200
+          ],
+          [
+            "gruyere",
+            1
+          ]
+        ],
+        "pantry": [
+          "Butter",
+          "Salz",
+          "Pfeffer",
+          "Muskat"
+        ],
+        "ingredients": [
+          "1 Kuchenteig, ausgewalzt",
+          "500 g Lauch",
+          "2 Zwiebeln",
+          "3 Eier",
+          "200 g Vollrahm",
+          "130 g Gruyère, gerieben",
+          "1 EL Butter",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "steps": [
+          "Ofen auf 200 °C Ober-/Unterhitze vorheizen und den Kuchenteig in eine Form legen, den Boden mehrmals einstechen.",
+          "Lauch in Ringe und Zwiebeln in Streifen schneiden.",
+          "Butter erhitzen und Lauch mit Zwiebeln 8 Minuten weich dünsten, mit Salz und Pfeffer würzen.",
+          "Eier mit Vollrahm, Muskat und der Hälfte des Gruyère verquirlen.",
+          "Gemüse auf dem Teig verteilen, Eiermasse darübergiessen und mit dem restlichen Gruyère bestreuen.",
+          "30 Minuten backen, bis die Quiche gestockt und goldbraun ist.",
+          "Tipp für die Lunchboxen: Quiche lässt sich kalt in Stücken essen, dazu passt ein Apfel."
+        ]
+      },
+      {
+        "id": "roesti-spinat-ei",
+        "name": "Rösti mit Spinat und Spiegelei",
+        "tags": [
+          "vegetarisch"
+        ],
+        "time": "40 Min.",
+        "minutes": 40,
+        "protein": 28,
+        "kcal": 700,
+        "items": [
+          [
+            "kartoffeln",
+            1200
+          ],
+          [
+            "spinat",
+            400
+          ],
+          [
+            "eier",
+            4
+          ],
+          [
+            "zwiebeln",
             1
           ],
           [
@@ -2449,61 +2106,253 @@ const WOCHEN = [
           ]
         ],
         "pantry": [
-          "Gemüsebouillon",
-          "Olivenöl",
-          "Rosmarin, getrocknet",
+          "Butter",
+          "Öl",
           "Salz",
-          "Pfeffer"
+          "Pfeffer",
+          "Muskat"
         ],
         "ingredients": [
-          "400 g Penne",
-          "2 Dosen Kichererbsen",
-          "2 Dosen gehackte Tomaten (460 g)",
+          "1,2 kg Kartoffeln, festkochend",
+          "400 g Blattspinat, tiefgekühlt",
+          "4 Eier",
           "1 Zwiebel",
-          "2 Knoblauchzehen",
-          "1 Karotte",
-          "800 ml Gemüsebouillon",
-          "3 EL Olivenöl",
-          "1 TL Rosmarin",
-          "130 g Gruyère Reibkäse",
-          "Salz, Pfeffer"
+          "130 g Gruyère, gerieben",
+          "2 EL Butter",
+          "2 EL Öl",
+          "Salz, Pfeffer, Muskat"
         ],
         "steps": [
-          "Zwiebel, Knoblauch und Karotte fein hacken.",
-          "2 EL Olivenöl in einem grossen Topf erhitzen. Gemüse mit dem Rosmarin 5 Minuten andünsten.",
-          "Kichererbsen abspülen. Mit Tomaten und Bouillon in den Topf geben und aufkochen.",
-          "Eine Kelle Kichererbsen herausnehmen, mit der Gabel zerdrücken und zurückgeben. So wird es sämig.",
-          "Penne roh dazugeben und 12 Minuten köcheln, dabei oft umrühren. Wird es zu dick, etwas Wasser nachgiessen.",
-          "Mit Salz und Pfeffer abschmecken. Mit Gruyère und einem Schuss Olivenöl servieren.",
-          "Für die Lunchboxen: Dickt ein, beim Aufwärmen etwas Wasser dazugeben."
+          "Kartoffeln mit der Schale 15 Minuten vorkochen, abkühlen lassen, schälen und grob raffeln.",
+          "Blattspinat auftauen lassen und gut ausdrücken. Zwiebel hacken und in Butter 3 Minuten andünsten, Spinat 3 Minuten mitbraten, mit Salz, Pfeffer und Muskat würzen.",
+          "Öl in einer grossen Pfanne erhitzen, die geraffelten Kartoffeln salzen, in die Pfanne drücken und 10 Minuten braten.",
+          "Rösti wenden, mit Gruyère bestreuen und weitere 8 Minuten braten.",
+          "Eier in einer zweiten Pfanne zu Spiegeleiern braten.",
+          "Rösti mit Spinat und Spiegelei anrichten.",
+          "Tipp für die Lunchboxen: Rösti in der Pfanne aufknuspern, das Ei kalt oder hart gekocht mitnehmen."
         ]
       },
       {
-        "id": "senf-poulet-blech",
-        "name": "Senf-Honig-Poulet vom Blech mit Patatli, Äpfeln und Rüebli",
+        "id": "aelplermagronen",
+        "name": "Älplermagronen mit Apfelmus",
         "tags": [
-          "poulet"
+          "vegetarisch"
         ],
-        "time": "20 Min. + 45 Min. Ofen",
-        "minutes": 65,
-        "protein": 50,
-        "kcal": 830,
+        "time": "40 Min.",
+        "minutes": 40,
+        "protein": 32,
+        "kcal": 850,
         "items": [
           [
-            "pouletschenkel",
-            1000
+            "hoernli",
+            500
           ],
           [
-            "patatli",
-            1000
-          ],
-          [
-            "aepfel",
-            2
+            "kartoffeln",
+            400
           ],
           [
             "zwiebeln",
             2
+          ],
+          [
+            "gruyere",
+            2
+          ],
+          [
+            "rahm",
+            200
+          ],
+          [
+            "apfelmus",
+            1
+          ]
+        ],
+        "pantry": [
+          "Butter",
+          "Salz",
+          "Pfeffer",
+          "Muskat"
+        ],
+        "ingredients": [
+          "500 g Hörnli",
+          "400 g Kartoffeln",
+          "2 Zwiebeln",
+          "260 g Gruyère, gerieben",
+          "200 g Vollrahm",
+          "1 Glas Apfelmus",
+          "2 EL Butter",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "steps": [
+          "Kartoffeln schälen und in 1 cm grosse Würfel schneiden.",
+          "Salzwasser aufkochen, die Kartoffeln 5 Minuten kochen, dann die Hörnli zugeben und nach Packungsangabe fertig garen.",
+          "Zwiebeln in Ringe schneiden und in Butter 15 Minuten bei mittlerer Hitze goldbraun rösten.",
+          "Hörnli und Kartoffeln abgiessen und zurück in den Topf geben.",
+          "Vollrahm und Gruyère unterrühren, bei kleiner Hitze schmelzen lassen und mit Salz, Pfeffer und Muskat abschmecken.",
+          "Mit den Röstzwiebeln und Apfelmus servieren.",
+          "Tipp für die Lunchboxen: Röstzwiebeln separat einpacken, damit sie knusprig bleiben."
+        ]
+      },
+      {
+        "id": "gebratener-reis-tofu",
+        "name": "Gebratener Reis mit Ei, Tofu und Gemüse",
+        "tags": [
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "25 Min.",
+        "minutes": 25,
+        "protein": 32,
+        "kcal": 720,
+        "items": [
+          [
+            "jasminreis",
+            320
+          ],
+          [
+            "eier",
+            4
+          ],
+          [
+            "tofu",
+            400
+          ],
+          [
+            "gemuesemix",
+            500
+          ],
+          [
+            "fruehlingszw",
+            1
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "ingwer",
+            20
+          ]
+        ],
+        "pantry": [
+          "Öl",
+          "Sojasauce",
+          "Salz"
+        ],
+        "ingredients": [
+          "320 g Jasminreis",
+          "4 Eier",
+          "400 g Tofu nature",
+          "500 g Gemüsemischung, tiefgekühlt",
+          "1 Bund Frühlingszwiebeln",
+          "2 Knoblauchzehen",
+          "20 g Ingwer",
+          "3 EL Öl",
+          "3 EL Sojasauce",
+          "Salz"
+        ],
+        "steps": [
+          "Jasminreis nach Packungsangabe kochen und auf einem Blech ausbreiten, damit er abtrocknet.",
+          "Tofu in Würfel schneiden und in Öl 8 Minuten knusprig braten, dann herausnehmen.",
+          "Knoblauch und Ingwer fein hacken, Frühlingszwiebeln in Ringe schneiden.",
+          "Gemüsemischung mit Knoblauch und Ingwer in der gleichen Pfanne 6 Minuten braten.",
+          "Reis zugeben und 4 Minuten mitbraten, dann an den Rand schieben, Eier in die Mitte schlagen und rühren, bis sie stocken.",
+          "Tofu, Sojasauce und Frühlingszwiebeln untermischen.",
+          "Tipp für die Lunchboxen: Der Reis vom Vortag gelingt am besten, er schmeckt auch kalt."
+        ]
+      },
+      {
+        "id": "linsen-suesskartoffel-eintopf",
+        "name": "Linsen-Süsskartoffel-Eintopf mit Curry",
+        "tags": [
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 18,
+        "kcal": 640,
+        "items": [
+          [
+            "suesskartoffeln",
+            700
+          ],
+          [
+            "rotelinsen",
+            200
+          ],
+          [
+            "kokosmilch",
+            1
+          ],
+          [
+            "currypaste",
+            1
+          ],
+          [
+            "zwiebeln",
+            2
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Salz"
+        ],
+        "ingredients": [
+          "700 g Süsskartoffeln",
+          "200 g Rote Linsen",
+          "1 Dose Kokosmilch",
+          "3 EL Rote Currypaste",
+          "2 Zwiebeln",
+          "600 ml Wasser",
+          "2 EL Olivenöl",
+          "Salz"
+        ],
+        "steps": [
+          "Zwiebeln fein hacken und Süsskartoffeln schälen und in kleine Würfel von etwa 1,5 cm schneiden.",
+          "Olivenöl in einem grossen Topf erhitzen und die Zwiebeln mit den Süsskartoffeln 4 Minuten unter Rühren andünsten.",
+          "Rote Linsen und Rote Currypaste dazugeben und 2 Minuten mitrösten, bis es kräftig duftet.",
+          "Kokosmilch und Wasser dazugiessen und alles aufkochen.",
+          "Die Hitze reduzieren und den Eintopf zugedeckt etwa 18 Minuten sanft köcheln lassen, bis Linsen und Süsskartoffeln weich sind.",
+          "Mit Salz abschmecken. Ist er zu dick, einen Schluck Wasser unterrühren.",
+          "Tipp für die Lunchboxen: Der Eintopf wird beim Stehen dicker. Beim Aufwärmen mit einem Schluck Wasser verdünnen."
+        ],
+        "source": {
+          "name": "Fooby",
+          "url": "https://fooby.ch/de/rezepte/amp.id-18979.html"
+        }
+      },
+      {
+        "id": "rindsgulasch-polenta",
+        "name": "Rindsgulasch mit Polenta",
+        "tags": [
+          "rind"
+        ],
+        "time": "20 Min. + 100 Min. Schmoren",
+        "minutes": 120,
+        "protein": 45,
+        "kcal": 760,
+        "items": [
+          [
+            "rindsgulasch",
+            600
+          ],
+          [
+            "zwiebeln",
+            3
+          ],
+          [
+            "peperoni",
+            2
+          ],
+          [
+            "tomatendose",
+            1
+          ],
+          [
+            "polenta",
+            250
           ],
           [
             "knoblauch",
@@ -2511,52 +2360,193 @@ const WOCHEN = [
           ],
           [
             "ruebli",
-            4
-          ],
-          [
-            "joghurt",
-            250
+            2
           ]
         ],
         "pantry": [
-          "grober Senf",
-          "Honig",
-          "Olivenöl",
+          "Öl",
+          "Paprikapulver",
+          "Rinds- oder Gemüsebouillon",
+          "Butter",
           "Salz",
           "Pfeffer"
         ],
         "ingredients": [
-          "1000 g Poulet-Oberschenkel",
-          "1000 g Kartoffeln Patatli",
-          "2 Äpfel",
-          "2 Zwiebeln",
-          "4 Rüebli",
+          "600 g Rindsgulasch",
+          "3 Zwiebeln",
+          "2 Peperoni",
+          "1 Dose gehackte Tomaten",
+          "250 g Polenta (Maisgriess)",
           "2 Knoblauchzehen",
-          "4 EL grober Senf",
-          "2 EL Honig",
-          "2 EL Olivenöl",
-          "250 g Joghurt nature",
+          "2 Rüebli",
+          "2 EL Öl",
+          "2 EL Paprikapulver",
+          "500 ml Bouillon",
+          "1 EL Butter",
           "Salz, Pfeffer"
         ],
         "steps": [
-          "Ofen auf 220 °C vorheizen. Patatli halbieren, Rüebli in Stängel, Äpfel in Schnitze und Zwiebeln in Streifen schneiden.",
-          "Gemüse und Äpfel mit der Hälfte von Olivenöl und Senf mischen, salzen und auf einem Blech mit Backpapier verteilen.",
-          "Knoblauch pressen und mit Honig, dem restlichen Senf und Öl verrühren. Poulet-Oberschenkel damit einstreichen, salzen und auf das Gemüse legen.",
-          "Im unteren Teil des Ofens 40 bis 45 Minuten backen, bis das Poulet goldbraun und die Patatli weich sind.",
-          "Joghurt mit Salz, Pfeffer und einem Löffel Senf zu einem Dip verrühren.",
-          "Poulet mit dem Ofengemüse und dem Dip servieren.",
-          "Für die Lunchboxen: Fleisch in Stücke schneiden und mit dem Gemüse einpacken. Schmeckt aufgewärmt oder kalt mit dem Dip."
+          "Rindsgulasch trockentupfen, salzen und in Öl portionsweise kräftig anbraten, dann herausnehmen.",
+          "Zwiebeln hacken und im Bratfett 6 Minuten bräunen, Knoblauch und Paprikapulver 1 Minute mitrösten.",
+          "Fleisch zurück in den Topf geben, gehackte Tomaten und Bouillon zugeben und zugedeckt 60 Minuten bei kleiner Hitze schmoren.",
+          "Rüebli in Scheiben und Peperoni in Würfel schneiden, zugeben und weitere 30 Minuten schmoren, bis das Fleisch zart ist.",
+          "Polenta nach Packungsangabe in Salzwasser kochen, Butter unterrühren.",
+          "Gulasch mit Salz und Pfeffer abschmecken und mit der Polenta servieren.",
+          "Tipp für die Lunchboxen: Gulasch schmeckt am nächsten Tag noch besser, Polenta separat oder mit Wasser aufwärmen."
         ],
-        "source": {
-          "name": "Fooby",
-          "url": "https://fooby.ch/en/recipes/14650/chicken-thighs-with-mustard-sauce"
-        },
         "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
         "prep": [
           {
             "daysBefore": 1,
-            "text": "Poulet-Oberschenkel aus dem Tiefkühler in den Kühlschrank legen"
+            "text": "Rindsgulasch aus dem Tiefkühler in den Kühlschrank legen"
           }
+        ]
+      },
+      {
+        "id": "hacktaetschli-kartoffelstock",
+        "name": "Hacktätschli mit Kartoffelstock und Erbsen",
+        "tags": [
+          "rind"
+        ],
+        "time": "45 Min.",
+        "minutes": 45,
+        "protein": 40,
+        "kcal": 780,
+        "items": [
+          [
+            "rinderhack",
+            500
+          ],
+          [
+            "kartoffeln",
+            1000
+          ],
+          [
+            "erbsen",
+            400
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "eier",
+            1
+          ],
+          [
+            "paniermehl",
+            50
+          ],
+          [
+            "milch",
+            1
+          ]
+        ],
+        "pantry": [
+          "Butter",
+          "Öl",
+          "Salz",
+          "Pfeffer",
+          "Muskat"
+        ],
+        "ingredients": [
+          "500 g Rindshackfleisch",
+          "1 kg Kartoffeln",
+          "400 g Erbsen, tiefgekühlt",
+          "1 Zwiebel",
+          "1 Ei",
+          "50 g Paniermehl",
+          "2 dl Vollmilch",
+          "2 EL Butter",
+          "1 EL Öl",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "steps": [
+          "Kartoffeln schälen, vierteln und in Salzwasser 20 Minuten weich kochen.",
+          "Zwiebel fein hacken und mit Rindshackfleisch, Ei, Paniermehl, Salz und Pfeffer gut verkneten, zu 8 flachen Tätschli formen.",
+          "Öl erhitzen und die Tätschli pro Seite 5 Minuten braten.",
+          "Kartoffeln abgiessen, mit warmer Vollmilch und Butter zerstampfen und mit Salz und Muskat abschmecken.",
+          "Erbsen 4 Minuten in Salzwasser oder in der Bratpfanne erhitzen.",
+          "Alles zusammen anrichten.",
+          "Tipp für die Lunchboxen: Tätschli schmecken auch kalt, den Stock mit einem Schuss Milch aufwärmen."
+        ],
+        "note": "Frisches Fleisch: am Samstag nach dem Einkauf einfrieren, ausser du kochst es am Montag oder Dienstag.",
+        "prep": [
+          {
+            "daysBefore": 1,
+            "text": "Rindshackfleisch aus dem Tiefkühler in den Kühlschrank legen"
+          }
+        ]
+      },
+      {
+        "id": "linsensalat-feta",
+        "name": "Linsensalat mit Rüebli, Feta und Ruchbrot",
+        "tags": [
+          "vegetarisch",
+          "schnell"
+        ],
+        "time": "20 Min.",
+        "minutes": 20,
+        "protein": 28,
+        "kcal": 640,
+        "items": [
+          [
+            "linsendose",
+            3
+          ],
+          [
+            "ruebli",
+            3
+          ],
+          [
+            "feta",
+            200
+          ],
+          [
+            "peterli",
+            1
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "zitronen",
+            1
+          ],
+          [
+            "brot",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Senf",
+          "Essig",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "3 Dosen Linsen",
+          "3 Rüebli",
+          "200 g Feta",
+          "1 Topf Peterli",
+          "1 Zwiebel",
+          "1 Zitrone",
+          "1 Ruchbrot",
+          "4 EL Olivenöl",
+          "1 EL Senf",
+          "2 EL Essig",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Linsen abspülen und gut abtropfen.",
+          "Rüebli raffeln, Zwiebel fein hacken und Peterli hacken.",
+          "Für die Sauce Senf, Essig, Zitronensaft und Olivenöl verrühren, mit Salz und Pfeffer abschmecken.",
+          "Linsen mit Rüebli, Zwiebel und Sauce mischen und 5 Minuten ziehen lassen.",
+          "Feta darüberbröseln und mit Peterli bestreuen.",
+          "Mit Ruchbrot servieren.",
+          "Tipp für die Lunchboxen: Kalt gut, Feta und Brot separat einpacken."
         ]
       },
       {
@@ -2619,76 +2609,6 @@ const WOCHEN = [
           "Gleichzeitig Penne in reichlich Salzwasser nach Packungsangabe kochen. Vor dem Abgiessen eine Tasse Kochwasser aufheben.",
           "Penne mit der Sauce mischen, bei Bedarf etwas Kochwasser dazugeben. Mit Pfeffer abschmecken.",
           "Mit Gruyère bestreuen."
-        ]
-      },
-      {
-        "id": "gnocchi-gratin",
-        "name": "Gnocchi-Gratin mit Aubergine und Mozzarella",
-        "tags": [
-          "italienisch",
-          "vegetarisch",
-          "schnell"
-        ],
-        "time": "30 Min.",
-        "minutes": 30,
-        "protein": 24,
-        "kcal": 690,
-        "items": [
-          [
-            "gnocchi47",
-            800
-          ],
-          [
-            "aubergine",
-            1
-          ],
-          [
-            "tomaten",
-            2
-          ],
-          [
-            "bohnen",
-            1
-          ],
-          [
-            "mozzarella",
-            2
-          ],
-          [
-            "zwiebeln",
-            1
-          ],
-          [
-            "knoblauch",
-            1
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Oregano",
-          "Salz",
-          "Pfeffer"
-        ],
-        "ingredients": [
-          "800 g Gnocchi",
-          "1 Aubergine",
-          "2 Dosen gehackte Tomaten (460 g)",
-          "1 Dose weisse Bohnen",
-          "2 Mozzarella (300 g)",
-          "1 Zwiebel",
-          "1 Knoblauchzehe",
-          "2 EL Olivenöl",
-          "1 TL Oregano",
-          "Salz, Pfeffer"
-        ],
-        "steps": [
-          "Ofen auf 220 Grad Ober- und Unterhitze vorheizen.",
-          "Aubergine würfeln, Zwiebel und Knoblauch hacken.",
-          "Olivenöl in einer Pfanne erhitzen, Aubergine 6 Minuten braten, Zwiebel und Knoblauch 2 Minuten mitbraten.",
-          "Tomaten, abgespülte Bohnen und Oregano dazugeben, 5 Minuten köcheln, salzen und pfeffern.",
-          "Gnocchi roh unter die Sauce mischen und alles in eine Auflaufform geben.",
-          "Mozzarella zerzupfen und darauf verteilen.",
-          "15 Minuten backen, bis der Käse goldbraun ist."
         ]
       },
       {
@@ -2913,77 +2833,16 @@ const WOCHEN = [
           "Mit Joghurt servieren.",
           "Für die Lunchboxen: Peperoni mit etwas Sauce einpacken. Schmeckt aufgewärmt und lauwarm."
         ]
-      },
-      {
-        "id": "linsen-suesskartoffel-eintopf",
-        "name": "Linsen-Süsskartoffel-Eintopf mit Curry",
-        "tags": [
-          "vegetarisch",
-          "schnell"
-        ],
-        "time": "30 Min.",
-        "minutes": 30,
-        "protein": 18,
-        "kcal": 640,
-        "items": [
-          [
-            "suesskartoffeln",
-            700
-          ],
-          [
-            "rotelinsen",
-            200
-          ],
-          [
-            "kokosmilch",
-            1
-          ],
-          [
-            "currypaste",
-            1
-          ],
-          [
-            "zwiebeln",
-            2
-          ]
-        ],
-        "pantry": [
-          "Olivenöl",
-          "Salz"
-        ],
-        "ingredients": [
-          "700 g Süsskartoffeln",
-          "200 g Rote Linsen",
-          "1 Dose Kokosmilch",
-          "3 EL Rote Currypaste",
-          "2 Zwiebeln",
-          "600 ml Wasser",
-          "2 EL Olivenöl",
-          "Salz"
-        ],
-        "steps": [
-          "Zwiebeln fein hacken und Süsskartoffeln schälen und in kleine Würfel von etwa 1,5 cm schneiden.",
-          "Olivenöl in einem grossen Topf erhitzen und die Zwiebeln mit den Süsskartoffeln 4 Minuten unter Rühren andünsten.",
-          "Rote Linsen und Rote Currypaste dazugeben und 2 Minuten mitrösten, bis es kräftig duftet.",
-          "Kokosmilch und Wasser dazugiessen und alles aufkochen.",
-          "Die Hitze reduzieren und den Eintopf zugedeckt etwa 18 Minuten sanft köcheln lassen, bis Linsen und Süsskartoffeln weich sind.",
-          "Mit Salz abschmecken. Ist er zu dick, einen Schluck Wasser unterrühren.",
-          "Tipp für die Lunchboxen: Der Eintopf wird beim Stehen dicker. Beim Aufwärmen mit einem Schluck Wasser verdünnen."
-        ],
-        "source": {
-          "name": "Fooby",
-          "url": "https://fooby.ch/de/rezepte/amp.id-18979.html"
-        }
       }
     ],
     "defaultSel": {
-      "mo": "poulet-reispfanne",
-      "di": "penne-aubergine",
-      "mi": "pasta-ceci",
-      "do": "gnocchi-gratin",
-      "fr": "linsen-bolognese",
-      "sa": "gefuellte-peperoni",
-      "so": "suesskartoffel-chili"
+      "mo": "pizza-margherita",
+      "di": "carbonara-bresaola",
+      "mi": "gnocchi-kuerbis-salbei",
+      "do": "roesti-spinat-ei",
+      "fr": "pasta-pomodoro",
+      "sa": "lasagne-classica",
+      "so": "aelplermagronen"
     }
   },
   {
