@@ -5,7 +5,7 @@ const WOCHEN = [
     "id": "2026-KW51",
     "start": "2026-12-14",
     "label": "Woche ab Mo 14.12. · Grosseinkauf Sa 12.12. · Migros-Aktionen bis Mi 16.12.",
-    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Die Aktionsseiten von Migros und Aldi waren heute nicht abrufbar, deshalb sind alle Preise geschätzt (Aktionen bitte im Laden prüfen). Die Auswahl besteht aus bewährten Rezepten von Fooby und GialloZafferano sowie eigenen Rezepten, in eigenen Worten.",
+    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Aldi-Aktionen (Basis-Sugo, Jasminreis, Magerquark) von rappn.ch, solange Vorrat; Migros-Aktionen von eini.app und rappn.ch geprüft, aber nichts davon passt in den Plan. Alle anderen Preise sind geschätzt. Rezeptideen von Fooby und GialloZafferano sowie eigene Rezepte, in eigenen Worten.",
     "products": {
       "rigatoni": {
         "name": "La Molisana Mezzi Rigatoni",
@@ -204,8 +204,7 @@ const WOCHEN = [
         "unit": "g",
         "pack": 1000,
         "price": 1.99,
-        "cat": "vorrat",
-        "approx": true
+        "cat": "vorrat"
       },
       "eier": {
         "name": "Freilandeier",
@@ -484,8 +483,7 @@ const WOCHEN = [
         "unit": "g",
         "pack": 250,
         "price": 1.25,
-        "cat": "kuehl",
-        "approx": true
+        "cat": "kuehl"
       },
       "risottoreis": {
         "name": "Risottoreis",
@@ -684,17 +682,16 @@ const WOCHEN = [
         "unit": "dose",
         "pack": 1,
         "price": 0.99,
-        "cat": "vorrat",
-        "approx": true
+        "cat": "vorrat"
       },
-      "orangen": {
-        "name": "Bio-Blondorangen",
-        "label": "1,5 kg, ca. 8 Stück",
+      "currypaste": {
+        "name": "Rote Currypaste",
+        "label": "Glas, ca. 120 g",
         "store": "Migros",
         "unit": "stk",
-        "pack": 8,
-        "price": 3.9,
-        "cat": "gemuese",
+        "pack": 1,
+        "price": 3.2,
+        "cat": "vorrat",
         "approx": true
       }
     },
@@ -2918,82 +2915,65 @@ const WOCHEN = [
         ]
       },
       {
-        "id": "lachs-walnuss-orange",
-        "name": "Ofenlachs mit Walnusskruste, Orangen-Dressing und Couscous",
+        "id": "linsen-suesskartoffel-eintopf",
+        "name": "Linsen-Süsskartoffel-Eintopf mit Curry",
         "tags": [
-          "fisch"
+          "vegetarisch",
+          "schnell"
         ],
-        "time": "15 Min. + 20 Min. Ofen",
-        "minutes": 35,
-        "protein": 41,
-        "kcal": 810,
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 18,
+        "kcal": 640,
         "items": [
           [
-            "lachs",
-            500
+            "suesskartoffeln",
+            700
           ],
           [
-            "orangen",
-            2
+            "rotelinsen",
+            200
           ],
           [
-            "zitronen",
+            "kokosmilch",
             1
           ],
           [
-            "walnuss",
-            60
+            "currypaste",
+            1
           ],
           [
-            "grana",
-            0.33
-          ],
-          [
-            "couscous",
-            250
-          ],
-          [
-            "broccoli",
-            500
+            "zwiebeln",
+            2
           ]
         ],
         "pantry": [
-          "Butter",
-          "Honig",
-          "Gemüsebouillon",
           "Olivenöl",
-          "Salz",
-          "Pfeffer"
+          "Salz"
         ],
         "ingredients": [
-          "500 g Lachsfilet ohne Haut",
-          "2 Orangen",
-          "1 Zitrone",
-          "60 g Walnüsse",
-          "40 g Grana Padano gerieben",
-          "1 EL weiche Butter",
-          "1 EL Honig",
-          "250 g Couscous",
-          "2,5 dl Gemüsebouillon",
-          "500 g Broccoli",
-          "3 EL Olivenöl",
-          "Salz, Pfeffer"
+          "700 g Süsskartoffeln",
+          "200 g Rote Linsen",
+          "1 Dose Kokosmilch",
+          "3 EL Rote Currypaste",
+          "2 Zwiebeln",
+          "600 ml Wasser",
+          "2 EL Olivenöl",
+          "Salz"
         ],
         "steps": [
-          "Ofen auf 200 °C vorheizen. Walnüsse grob hacken und mit Grana Padano, Butter und einer Prise Salz zwischen den Fingern zu Streuseln verreiben.",
-          "Lachsfilet in gleich grosse Stücke schneiden, auf ein Blech mit Backpapier legen, mit Honig bestreichen, salzen und die Streusel darauf verteilen.",
-          "Broccoli in Röschen teilen, mit einem Teil des Olivenöls und Salz mischen und neben den Lachs legen. Alles 18 bis 20 Minuten in der Ofenmitte backen.",
-          "Couscous in eine Schüssel geben, mit kochender Gemüsebouillon übergiessen, zudecken und 5 Minuten quellen lassen. Mit einer Gabel auflockern.",
-          "Von einer der Orangen etwas Schale abreiben. Orangen schälen, in Stücke schneiden und den Saft auffangen.",
-          "Orangensaft mit Saft der Zitrone, restlichem Öl, Salz und Pfeffer verrühren und die Orangenstücke dazugeben.",
-          "Couscous mit Broccoli und Lachs anrichten und das Dressing darüberträufeln.",
-          "Für die Lunchboxen: Der Lachs schmeckt auch kalt. Das Dressing in ein kleines Glas füllen und erst vor dem Essen darübergeben."
+          "Zwiebeln fein hacken und Süsskartoffeln schälen und in kleine Würfel von etwa 1,5 cm schneiden.",
+          "Olivenöl in einem grossen Topf erhitzen und die Zwiebeln mit den Süsskartoffeln 4 Minuten unter Rühren andünsten.",
+          "Rote Linsen und Rote Currypaste dazugeben und 2 Minuten mitrösten, bis es kräftig duftet.",
+          "Kokosmilch und Wasser dazugiessen und alles aufkochen.",
+          "Die Hitze reduzieren und den Eintopf zugedeckt etwa 18 Minuten sanft köcheln lassen, bis Linsen und Süsskartoffeln weich sind.",
+          "Mit Salz abschmecken. Ist er zu dick, einen Schluck Wasser unterrühren.",
+          "Tipp für die Lunchboxen: Der Eintopf wird beim Stehen dicker. Beim Aufwärmen mit einem Schluck Wasser verdünnen."
         ],
         "source": {
           "name": "Fooby",
-          "url": "https://fooby.ch/en/recipes/28868/salmon-fillet-with-orange-dressing"
-        },
-        "note": "Frischer Fisch: am Montag oder Dienstag kochen."
+          "url": "https://fooby.ch/de/rezepte/amp.id-18979.html"
+        }
       }
     ],
     "defaultSel": {
