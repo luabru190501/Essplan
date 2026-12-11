@@ -20,6 +20,7 @@ function extrasConnect() {
       if (v) apply(v);
       else if (first && local()) sync.api.set(sync.api.ref(sync.db, base + path), local()).catch(() => {});
       first = false; xSave();
+      if (path === "einkauf/basis" && typeof jarvisSync === "function") { jarvisBasisSeen = true; jarvisSync(); }
       if (ui.area === "haushalt" || ui.area === "essen" || ui.area === "start") render(true);
     });
   };

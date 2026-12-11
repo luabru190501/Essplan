@@ -1,0 +1,37 @@
+name: Jarvis-Plan synchronisieren
+
+# Schreibt die berechnete Einkaufsliste jeder Woche nach
+# haushalte/<haushalt>/wochen/<woche>/jarvis_plan, auch wenn niemand die App öffnet.
+on:
+  push:
+    branches: [main]
+    paths:
+      - daten.js
+      - app.js
+      - basis.js
+      - extras.js
+      - tools/jarvis-sync.mjs
+      - .github/workflows/jarvis-sync.yml
+  schedule:
+    - cron: "17 */6 * * *"   # zusätzlich alle 6 Stunden zum Abgleich
+  workflow_dispatch: {}
+
+concurrency:
+  group: jarvis-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Browser installieren
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: jarvis_plan abgleichen
+        run: node tools/jarvis-sync.mjs

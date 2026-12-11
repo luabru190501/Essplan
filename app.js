@@ -234,9 +234,9 @@ async function connectSync() {
     const app = appMod.initializeApp(SYNC.firebase);
     const db = dbMod.getDatabase(app);
     sync = { mode: "connecting", db, api: dbMod, base: "haushalte/" + SYNC.haushalt + "/wochen" };
-    if (typeof putzConnect === "function") putzConnect();
-    if (typeof kalConnect === "function") kalConnect();
-    if (typeof startConnect === "function") startConnect();
+    if (!JARVIS_ONLY && typeof putzConnect === "function") putzConnect();
+    if (!JARVIS_ONLY && typeof kalConnect === "function") kalConnect();
+    if (!JARVIS_ONLY && typeof startConnect === "function") startConnect();
     if (typeof extrasConnect === "function") extrasConnect();
     dbMod.onValue(dbMod.ref(db, ".info/connected"), s => { sync.mode = s.val() ? "online" : "offline"; renderSyncChip(); if (s.val()) jarvisSync(); });
     let first = true;
@@ -256,7 +256,7 @@ async function connectSync() {
       }
       if (first) {
         first = false;
-        for (const [id, s] of Object.entries(store.weeks)) if (!remote[id] && weekById[id]) pushWeek(id);
+        if (!JARVIS_ONLY) for (const [id, s] of Object.entries(store.weeks)) if (!remote[id] && weekById[id]) pushWeek(id);
       }
       saveLocal();
       jarvisLoaded = true;
@@ -278,7 +278,11 @@ function pushWeek(id) {
    Schreibt nur, wenn sich der Plan gegenüber dem Stand in Firebase wirklich geändert hat. */
 const jarvisRemote = {};   /* letzter bekannter jarvis_plan je Woche, aus Firebase (normalisiert) */
 const jarvisTimers = {}, jarvisWrites = {};
-let jarvisLoaded = false;
+let jarvisLoaded = false, jarvisBasisSeen = false;
+const JARVIS_ONLY = /[?&]jarvis=1/.test(location.search);   /* automatischer Lauf (GitHub Actions): nur Jarvis-Plan abgleichen */
+const jarvisStats = { evaluated: new Set(), pending: 0, ok: 0, err: 0, lastError: "" };
+const jarvisReady = () => !!(sync.api && jarvisLoaded && jarvisBasisSeen && sync.mode === "online");
+window.__jarvis = { get ready() { return jarvisReady(); }, get weeks() { return weeks.length; }, get evaluated() { return jarvisStats.evaluated.size; }, get pending() { return jarvisStats.pending; }, get ok() { return jarvisStats.ok; }, get err() { return jarvisStats.err; }, get lastError() { return jarvisStats.lastError; } };
 function jarvisStable(v) {
   /* gleiche Normalisierung für Firebase-Stand und eigene Berechnung: Schlüssel sortiert, leere Werte weglassen */
   const norm = x => {
@@ -300,21 +304,26 @@ function jarvisPlanOf(w) {
   return { ready: true, items };
 }
 function jarvisSync() {
-  if (!sync.api || !jarvisLoaded || sync.mode !== "online") return;
+  if (!jarvisReady()) return;
   for (const w of weeks) {
     clearTimeout(jarvisTimers[w.id]);
     jarvisTimers[w.id] = setTimeout(() => jarvisPush(w), 800);
   }
 }
 function jarvisPush(w) {
-  if (!sync.api || !jarvisLoaded || sync.mode !== "online") return;
-  let plan; try { plan = jarvisPlanOf(w); } catch (e) { return; }
+  if (!jarvisReady()) return;
+  let plan; try { plan = jarvisPlanOf(w); } catch (e) { jarvisStats.lastError = String(e); return; }
+  jarvisStats.evaluated.add(w.id);
   if (jarvisStable(plan) === (jarvisRemote[w.id] || "")) return;   /* nichts geändert: kein Schreibvorgang */
   /* Notbremse gegen Schleifen: höchstens 8 Schreibvorgänge pro Woche und Minute */
   const now = Date.now(), recent = (jarvisWrites[w.id] = (jarvisWrites[w.id] || []).filter(t => now - t < 60000));
   if (recent.length >= 8) return;
   recent.push(now);
-  sync.api.update(sync.api.ref(sync.db, sync.base + "/" + w.id), { jarvis_plan: plan }).catch(() => {});
+  jarvisStats.pending++;
+  sync.api.update(sync.api.ref(sync.db, sync.base + "/" + w.id), { jarvis_plan: plan })
+    .then(() => { jarvisStats.ok++; })
+    .catch(e => { jarvisStats.err++; jarvisStats.lastError = String(e && e.message || e); })
+    .finally(() => { jarvisStats.pending--; });
 }
 function patch(id, p) {
   saveLocal();
