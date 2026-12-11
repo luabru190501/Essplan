@@ -80,17 +80,24 @@ function art(r, cls = "") {
   return `<div class="art art-${artColor(r)} ${cls}" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><svg class="dish" viewBox="0 0 100 100" aria-hidden="true">${DISH[artKind(r)] || DISH.plate}</svg></div>`;
 }
 
-const CATS = [["gemuese", "Gemüse & Früchte"], ["brot", "Brot"], ["fleisch", "Fleisch & Fisch"], ["kuehl", "Kühlregal"], ["vorrat", "Vorrat"], ["tk", "Tiefkühler"], ["andere", "Weiteres"]];
+const CATS = [["gemuese", "Gemüse & Früchte"], ["brot", "Brot"], ["fleisch", "Fleisch & Fisch"], ["kuehl", "Kühlregal"], ["vorrat", "Vorrat"], ["tk", "Tiefkühler"], ["getraenke", "Getränke"], ["haushalt", "Haushalt & Putzmittel"], ["andere", "Weiteres"]];
 const CAT_ORDER = Object.fromEntries(CATS.map((c, i) => [c[0], i]));
+/* Reihenfolge ist wichtig: Spezielles zuerst (z. B. «Zahnpasta» gehört zu Haushalt, nicht zu Pasta) */
+const CAT_RULES = [
+  ["haushalt", /wc-?papier|toilettenpapier|klopapier|haushaltspapier|küchenrolle|küchenpapier|waschmittel|weichspüler|spülmittel|geschirrspül|spülmaschine|tabs\b|reiniger|putzmittel|putz|entkalk|schwamm|lappen|wischtuch|staubtuch|bürste|abfallsack|kehrichtsack|müllbeutel|müllsack|abfallbeutel|zahnpasta|zahnbürste|zahnseide|mundspül|shampoo|spülung|duschgel|seife|deo\b|deodorant|tampon|binden|windel|taschentuch|tücher|watte|rasier|sonnencreme|bodylotion|handcreme|batterie|glühbirne|leuchtmittel|kerze|alufolie|backpapier|frischhaltefolie|gefrierbeutel|servietten|handschuh|mop\b|besen|schaufel|sagrotan|desinfekt|glasreiniger|kalkentferner|gummihandschuhe|rasierer|pflaster|medikament|ohrstäbchen|wattestäbchen|hygiene|insektenspray|raumspray|duftkerze|müll|abfall/],
+  ["tk", /tiefgekühlt|tiefkühl|\btk\b|glace|glacé|\beis\b|gefroren|fischstäbli|fischstäbchen|tk-/],
+  ["getraenke", /wasser|mineral|sprudel|\bsaft|cola|limo|eistee|iced tea|\bbier|\bwein|prosecco|champagner|sirup|kaffee|espresso|kaffeekapsel|\btee\b|tee-|teebeutel|energy|smoothie|schorle|rivella|ovo|kakao|getränk|spirituose|whisky|gin\b|vodka|apfelsaft|orangensaft/],
+  ["brot", /brot|bürli|zopf|baguette|brötchen|gipfel|croissant|toast|fladen|focaccia|wraps?\b|tortilla|pita|laugen|semmel|weggli|knäcke/],
+  ["fleisch", /poulet|huhn|hähnchen|rind|kalb|lamm|lachs|fisch|forelle|dorade|crevette|garnele|thon|hack|geschnetzelt|steak|filet|schnitzel|gulasch|bresaola|wurst|speck|schinken|salami|entrecôte|braten|bratwurst|cordon|ente\b|pute|truthahn/],
+  ["kuehl", /käse|gruyère|mozzarella|parmesan|grana|feta|halloumi|ricotta|mascarpone|tofu|\beier\b|\bei\b|hafer ?drink|sojadrink|mandeldrink|hafermilch|sojamilch|milch|joghurt|rahm|\bquark|butter|margarine|gnocchi|frischkäse|philadelphia|skyr|kefir|pesto frisch|frische pasta|ravioli|tortelloni|hummus|aufschnitt|dessert|pudding|crème|sauerrahm|vanillesauce|teig(?!w)|blätterteig|pizzateig|kuchenteig/],
+  ["gemuese", /banane|apfel|äpfel|birne|orange|mandarine|clementine|zitrone|limette|grapefruit|beere|erdbeer|himbeer|heidelbeer|brombeer|traube|kiwi|mango|ananas|avocado|melone|pfirsich|nektarine|aprikose|zwetschg|pflaume|kirsche|feige|granatapfel|papaya|litschi|obst|frucht|gemüse|salat|rucola|spinat|kabis|kohl|lauch|karotte|rüebli|zwiebel|knoblauch|ingwer|aubergine|kartoffel|tomate|peterli|petersilie|basilikum|schnittlauch|minze|koriander|dill|thymian|rosmarin|salbei|kräuter|zucchetti|zucchini|peperoni|paprika|pilz|champignon|broccoli|brokkoli|blumenkohl|kürbis|fenchel|sellerie|gurke|radies|randen|rande\b|rettich|spargel|mais\b|chili|frühlingszwiebel|mangold|chicorée|nüssli|kresse|sprossen|kohlrabi|süsskartoffel|patatli/],
+  ["vorrat", /dose|konserve|reis|penne|spaghetti|pasta|nudel|hörnli|couscous|linsen|bohnen|kichererbsen|erbsen|mehl|polenta|griess|haferflocken|müesli|cornflakes|flocken|zucker|salz|pfeffer|gewürz|öl\b|olivenöl|essig|sauce|sugo|ketchup|senf|mayo|honig|konfi|marmelade|nutella|aufstrich|erdnuss|nüsse|nuss|mandel|walnuss|cashew|rosinen|trockenfrüchte|chips|schoggi|schokolade|guetzli|keks|cracker|snack|riegel|popcorn|bouillon|passata|tomatenmark|kokosmilch|backpulver|hefe\b|maizena|stärke|vanille|kakaopulver|tomaten gehackt|thunfisch dose|oliven|kapern|gewürzgurke|tahini|sojasauce|curry|paprikapulver|nudeln|quinoa|bulgur|tortellini trocken/]
+];
 function catOf(p) {
   if (p.cat && p.cat in CAT_ORDER) return p.cat;
-  const n = (p.name + " " + p.label).toLowerCase();
-  if (/tiefgekühlt|tk\b|tiefkühl/.test(n)) return "tk";
-  if (/poulet|rind|lachs|fisch|crevette|hack|geschnetzelt|steak/.test(n)) return "fleisch";
-  if (/brot|bürli|zopf|baguette/.test(n)) return "brot";
-  if (/käse|gruyère|mozzarella|tofu|eier|milch|joghurt|rahm|quark|butter|gnocchi|frisch/.test(n)) return "kuehl";
-  if (/dose|reis|penne|pasta|nudel|linsen|bohnen|kichererbsen|mehl|polenta|couscous/.test(n)) return "vorrat";
-  if (/kabis|lauch|karotte|zwiebel|knoblauch|ingwer|zitrone|aubergine|kartoffel|tomate|salat|peterli|kräuter|zucchetti|peperoni|pilz|spinat|apfel|birne|orange|broccoli|blumenkohl|kürbis|fenchel|sellerie/.test(n)) return "gemuese";
+  const n = ((p.name || "") + " " + (p.label || "")).toLowerCase();
+  if (/kokosmilch|kokosnuss|erdnussbutter|nussbutter|nussmus|mandelmus/.test(n)) return "vorrat";
+  for (const [cat, re] of CAT_RULES) if (re.test(n)) return cat;
   return "andere";
 }
 const FRAC = { "½": 0.5, "¼": 0.25, "¾": 0.75, "⅓": 1 / 3, "⅔": 2 / 3 };

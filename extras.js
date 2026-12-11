@@ -44,14 +44,14 @@ function haushaltNav() {
 const SHOPS = ["Migros", "Aldi", "Coop", "Andere"];
 function extraRows(s) {
   return Object.entries(s.extra || {}).filter(([, x]) => x && x.name).map(([id, x]) => ({
-    key: "x_" + id, id, extra: true, name: x.name, store: SHOPS.includes(x.store) ? x.store : "Andere", cat: catOf({ name: x.name, label: "" }), qty: x.qty || ""
+    key: "x_" + id, id, extra: true, name: x.name, store: SHOPS.includes(x.store) ? x.store : "Andere", cat: catOf({ name: x.name, label: "", cat: x.cat }), qty: x.qty || ""
   }));
 }
 function extraRowHtml(r, s) {
   const c = !!s.checked[r.key];
   return `<label class="item${c ? " checked" : ""}"><input type="checkbox" data-check="${r.key}"${c ? " checked" : ""}>
     <span><span class="name">${esc(r.name)}</span>${r.qty ? `<br><span class="info">${esc(r.qty)}</span>` : ""}</span>
-    <span class="price"><button class="havebtn" data-xdel="${r.id}">Entfernen</button></span></label>`;
+    <span class="price"><select class="xicat" data-xicat="${r.id}" aria-label="Kategorie ändern">${CATS.map(([k, l]) => `<option value="${k}"${k === r.cat ? " selected" : ""}>${l}</option>`).join("")}</select><button class="havebtn" data-xdel="${r.id}">Entfernen</button></span></label>`;
 }
 function addExtraHtml(w) {
   const favs = Object.entries(X.fav).filter(([, f]) => f && f.name).sort((a, b) => a[1].name.localeCompare(b[1].name, "de"));
@@ -69,7 +69,7 @@ function addExtraHtml(w) {
 addExtraHtml.shop = "Migros";
 function addExtra(w, name, store) {
   const s = wstate(w); if (!s.extra) s.extra = {};
-  const id = newId("x"), item = { name, store, qty: "" };
+  const id = newId("x"), item = { name, store, qty: "", cat: catOf({ name, label: "" }) };
   s.extra[id] = item; patch(w.id, { ["extra/" + id]: item });
 }
 
@@ -268,6 +268,11 @@ $("view").addEventListener("change", e => {
   if (t.dataset.udone) {
     const id = t.dataset.udone; X.umzug.items[id] = { ...(X.umzug.items[id] || {}), done: t.checked };
     xPatch("umzug/items/" + id, { done: t.checked }); return render(true);
+  }
+  if (t.dataset.xicat) {
+    const w = activeWeek(), s = wstate(w), id = t.dataset.xicat;
+    if (s.extra && s.extra[id]) { s.extra[id].cat = t.value; patch(w.id, { ["extra/" + id + "/cat"]: t.value }); }
+    return render(true);
   }
   if (t.id === "uDate") { X.umzug.datum = t.value || ""; xPatch("umzug", { datum: X.umzug.datum }); return render(true); }
 });
