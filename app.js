@@ -238,12 +238,13 @@ async function connectSync() {
     if (typeof kalConnect === "function") kalConnect();
     if (typeof startConnect === "function") startConnect();
     if (typeof extrasConnect === "function") extrasConnect();
-    dbMod.onValue(dbMod.ref(db, ".info/connected"), s => { sync.mode = s.val() ? "online" : "offline"; renderSyncChip(); });
+    dbMod.onValue(dbMod.ref(db, ".info/connected"), s => { sync.mode = s.val() ? "online" : "offline"; renderSyncChip(); if (s.val()) jarvisSync(); });
     let first = true;
     dbMod.onValue(dbMod.ref(db, sync.base), snap => {
       const remote = snap.val() || {};
       for (const [id, r] of Object.entries(remote)) {
         if (!weekById[id]) continue;
+        jarvisRemote[id] = jarvisStable(r.jarvis_plan);
         store.weeks[id] = {
           sel: r.sel || {},
           checked: r.checked || {},
@@ -258,6 +259,7 @@ async function connectSync() {
         for (const [id, s] of Object.entries(store.weeks)) if (!remote[id] && weekById[id]) pushWeek(id);
       }
       saveLocal();
+      jarvisLoaded = true;
       render(true);
     }, () => { sync.mode = "local"; renderSyncChip(); });
   } catch (e) { sync.mode = "local"; renderSyncChip(); }
@@ -268,7 +270,51 @@ function remoteWeek(id) {
 }
 function pushWeek(id) {
   if (!sync.api) return;
-  sync.api.set(sync.api.ref(sync.db, sync.base + "/" + id), remoteWeek(id)).catch(() => {});
+  sync.api.update(sync.api.ref(sync.db, sync.base + "/" + id), remoteWeek(id)).catch(() => {});
+}
+/* ---------- Jarvis-Schnittstelle ----------
+   Schreibt die berechnete Einkaufsliste jeder Woche nach
+   haushalte/<haushalt>/wochen/<woche>/jarvis_plan. checked, have und extra bleiben unberührt.
+   Schreibt nur, wenn sich der Plan gegenüber dem Stand in Firebase wirklich geändert hat. */
+const jarvisRemote = {};   /* letzter bekannter jarvis_plan je Woche, aus Firebase (normalisiert) */
+const jarvisTimers = {}, jarvisWrites = {};
+let jarvisLoaded = false;
+function jarvisStable(v) {
+  /* gleiche Normalisierung für Firebase-Stand und eigene Berechnung: Schlüssel sortiert, leere Werte weglassen */
+  const norm = x => {
+    if (x === null || x === undefined || x === "") return undefined;
+    if (typeof x !== "object") return x;
+    const o = {};
+    for (const k of Object.keys(x).sort()) { const n = norm(x[k]); if (n !== undefined) o[k] = n; }
+    return Object.keys(o).length ? o : undefined;
+  };
+  const n = norm(v);
+  return n === undefined ? "" : JSON.stringify(n);
+}
+function jarvisPlanOf(w) {
+  const list = shoppingList(w), items = {};
+  /* Rezeptzutaten und Basis-Artikel: dieselben Schlüssel und Mengen wie in der Einkaufsliste */
+  for (const r of list.rows) items[r.key] = { name: r.p.name, store: r.p.store || "Andere", qty: needText(r), cat: r.cat, kind: "buy" };
+  /* Grundvorrat (Öl, Salz, Gewürze …) */
+  for (const p of list.pantry) items[p.key] = { name: p.name, store: "Vorrat", qty: "nach Bedarf", cat: "vorrat", kind: "pantry" };
+  return { ready: true, items };
+}
+function jarvisSync() {
+  if (!sync.api || !jarvisLoaded || sync.mode !== "online") return;
+  for (const w of weeks) {
+    clearTimeout(jarvisTimers[w.id]);
+    jarvisTimers[w.id] = setTimeout(() => jarvisPush(w), 800);
+  }
+}
+function jarvisPush(w) {
+  if (!sync.api || !jarvisLoaded || sync.mode !== "online") return;
+  let plan; try { plan = jarvisPlanOf(w); } catch (e) { return; }
+  if (jarvisStable(plan) === (jarvisRemote[w.id] || "")) return;   /* nichts geändert: kein Schreibvorgang */
+  /* Notbremse gegen Schleifen: höchstens 8 Schreibvorgänge pro Woche und Minute */
+  const now = Date.now(), recent = (jarvisWrites[w.id] = (jarvisWrites[w.id] || []).filter(t => now - t < 60000));
+  if (recent.length >= 8) return;
+  recent.push(now);
+  sync.api.update(sync.api.ref(sync.db, sync.base + "/" + w.id), { jarvis_plan: plan }).catch(() => {});
 }
 function patch(id, p) {
   saveLocal();
@@ -794,6 +840,7 @@ function render(keepScroll = false) {
   if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
   const wk = v.querySelector('.wk[aria-pressed="true"]'); if (wk && wk.scrollIntoView) wk.scrollIntoView({ inline: "center", block: "nearest" });
   if (keepScroll) window.scrollTo(0, y);
+  jarvisSync();
   if (sheetCtx && sheetCtx.type === "recipe") { const sw = weekById[sheetCtx.week]; $("sheet").querySelectorAll("[data-assign]").forEach(b => b.setAttribute("aria-pressed", String(wstate(sw).sel[b.dataset.assign] === sheetCtx.recipe))); }
 }
 
