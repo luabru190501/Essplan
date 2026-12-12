@@ -5,7 +5,7 @@ const WOCHEN = [
     "id": "2026-KW51",
     "start": "2026-12-14",
     "label": "Woche ab Mo 14.12. · Grosseinkauf Sa 12.12. · Migros-Aktionen bis Mi 16.12.",
-    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Aldi-Aktionen (Basis-Sugo, Jasminreis, Magerquark, Vollmilch) von rappn.ch, solange Vorrat; Migros-Aktionen von eini.app und rappn.ch geprüft, aber nichts davon passt in den Plan. Alle anderen Preise sind geschätzt. Neue Rezepte, in eigenen Worten; ein Rezept nach Fooby.",
+    "updated": "Preise Stand 10.12.2026, Kanton Zürich. Aldi-Aktionen (Basis-Sugo, Jasminreis, Magerquark, Vollmilch) von rappn.ch, solange Vorrat; Migros-Aktionen von eini.app und rappn.ch geprüft, aber nichts davon passt in den Plan. Alle anderen Preise sind geschätzt. Neue Rezepte, in eigenen Worten, dazu 10 Thermomix-Rezepte (Filter «Thermomix»); ein Rezept nach Fooby.",
     "products": {
       "rigatoni": {
         "name": "La Molisana Mezzi Rigatoni",
@@ -2832,6 +2832,709 @@ const WOCHEN = [
           "Zugedeckt 20 Minuten, dann offen 15 Minuten backen, bis die Peperoni weich sind.",
           "Mit Joghurt servieren.",
           "Für die Lunchboxen: Peperoni mit etwas Sauce einpacken. Schmeckt aufgewärmt und lauwarm."
+        ]
+      },
+      {
+        "id": "tm-tomatencremesuppe",
+        "name": "Tomatencremesuppe mit Basilikum und Ruchbrot",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 17,
+        "kcal": 560,
+        "items": [
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "tomaten",
+            3
+          ],
+          [
+            "kartoffeln",
+            300
+          ],
+          [
+            "basilikum",
+            1
+          ],
+          [
+            "rahm",
+            100
+          ],
+          [
+            "grana",
+            0.5
+          ],
+          [
+            "brot",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Gemüsebouillon",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "3 Dosen gehackte Tomaten (je 230 g)",
+          "300 g Kartoffeln",
+          "1 Topf Basilikum",
+          "100 g Vollrahm",
+          "60 g Grana Padano, gerieben",
+          "1 Ruchbrot (500 g)",
+          "2 EL Olivenöl",
+          "600 ml Wasser",
+          "1 EL Gemüsebouillon (Pulver)",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Zwiebel und Knoblauch grob zerkleinern, in den Mixtopf geben und 5 Sekunden auf Stufe 5 hacken. Mit dem Spatel nach unten schieben.",
+          "Olivenöl zugeben und 3 Minuten bei 100 °C auf Stufe 1 dünsten.",
+          "Kartoffeln schälen und in kleine Würfel schneiden. Mit den Tomaten, dem Wasser und der Bouillon in den Mixtopf geben und 20 Minuten bei 100 °C auf Stufe 1 garen (Messbecher aufgesetzt).",
+          "Basilikumblätter und Rahm zugeben, den Deckel gut verschliessen und die Suppe 1 Minute langsam von Stufe 1 auf Stufe 8 steigernd pürieren. Vorsicht, sie ist heiss.",
+          "Mit Salz und Pfeffer abschmecken. Mit Grana Padano bestreuen, das Brot dazu schneiden.",
+          "Tipp für die Lunchboxen: Die Suppe hält sich gut 3 Tage im Kühlschrank und schmeckt aufgewärmt noch besser."
+        ]
+      },
+      {
+        "id": "tm-kuerbis-kokos-suppe",
+        "name": "Kürbis-Kokos-Suppe mit Kichererbsen",
+        "tags": [
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 20,
+        "kcal": 620,
+        "items": [
+          [
+            "kuerbis",
+            700
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "ingwer",
+            20
+          ],
+          [
+            "kokosmilch",
+            1
+          ],
+          [
+            "kichererbsen",
+            1
+          ],
+          [
+            "brot",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Gemüsebouillon",
+          "Salz",
+          "Pfeffer",
+          "Muskat"
+        ],
+        "ingredients": [
+          "700 g Butternut-Kürbis",
+          "1 Zwiebel",
+          "20 g Ingwer",
+          "1 Dose Kokosmilch (400 ml)",
+          "1 Dose Kichererbsen (400 g)",
+          "1 Ruchbrot (500 g)",
+          "2 EL Olivenöl",
+          "400 ml Wasser",
+          "1 EL Gemüsebouillon (Pulver)",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "steps": [
+          "Kürbis schälen, entkernen und in Würfel schneiden. Zwiebel und Ingwer grob zerkleinern.",
+          "Zwiebel und Ingwer in den Mixtopf geben und 5 Sekunden auf Stufe 5 hacken. Olivenöl zugeben und 3 Minuten bei 100 °C auf Stufe 1 dünsten.",
+          "Kürbis, Wasser und Bouillon zugeben und 18 Minuten bei 100 °C auf Stufe 1 garen (Messbecher aufgesetzt).",
+          "Kokosmilch zugeben und 1 Minute langsam von Stufe 1 auf Stufe 8 steigernd pürieren. Mit Salz, Pfeffer und etwas Muskat abschmecken.",
+          "Kichererbsen abspülen, in einer Pfanne mit etwas Öl 5 Minuten knusprig anbraten und über die Suppe geben.",
+          "Das Brot dazu schneiden."
+        ]
+      },
+      {
+        "id": "tm-erbsen-zitronen-risotto",
+        "name": "Erbsen-Zitronen-Risotto aus dem Thermomix",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 21,
+        "kcal": 640,
+        "items": [
+          [
+            "risottoreis",
+            320
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "erbsen",
+            250
+          ],
+          [
+            "zitronen",
+            1
+          ],
+          [
+            "grana",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Butter",
+          "Gemüsebouillon",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "320 g Risottoreis",
+          "1 Zwiebel",
+          "250 g Erbsen, tiefgekühlt",
+          "1 Zitrone",
+          "120 g Grana Padano, gerieben",
+          "1 Liter Wasser",
+          "1 EL Gemüsebouillon (Pulver)",
+          "1 EL Olivenöl",
+          "2 EL Butter",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Zwiebel grob zerkleinern, in den Mixtopf geben und 5 Sekunden auf Stufe 5 hacken. Mit dem Spatel nach unten schieben.",
+          "Olivenöl und 1 EL Butter zugeben und 3 Minuten bei 100 °C auf Stufe 1 dünsten.",
+          "Risottoreis zugeben und 2 Minuten bei 100 °C im Linkslauf auf Rührstufe anrösten.",
+          "Wasser und Bouillon zugeben und 14 Minuten bei 100 °C im Linkslauf auf Rührstufe garen (Messbecher aufgesetzt).",
+          "Gefrorene Erbsen zugeben und weitere 4 Minuten bei 100 °C im Linkslauf auf Rührstufe garen.",
+          "Abrieb und Saft der Zitrone, Grana Padano und die restliche Butter zugeben und 30 Sekunden im Linkslauf auf Rührstufe verrühren. Mit Salz und Pfeffer abschmecken und 3 Minuten zugedeckt ruhen lassen.",
+          "Tipp für die Lunchboxen: Mit einem Schuss Wasser aufwärmen, dann wird der Risotto wieder cremig."
+        ]
+      },
+      {
+        "id": "tm-bolognese-spaghetti",
+        "name": "Ragù alla Bolognese mit Spaghetti",
+        "tags": [
+          "italienisch",
+          "rind",
+          "thermomix"
+        ],
+        "time": "45 Min.",
+        "minutes": 45,
+        "protein": 42,
+        "kcal": 780,
+        "items": [
+          [
+            "rinderhack",
+            500
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "ruebli",
+            2
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "tomaten",
+            3
+          ],
+          [
+            "spaghetti",
+            400
+          ],
+          [
+            "grana",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Rinds- oder Gemüsebouillon",
+          "Oregano",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "500 g Rindshackfleisch",
+          "1 Zwiebel",
+          "2 Rüebli",
+          "2 Knoblauchzehen",
+          "3 Dosen gehackte Tomaten (je 230 g)",
+          "400 g Spaghetti",
+          "60 g Grana Padano, gerieben",
+          "2 EL Olivenöl",
+          "1 TL Bouillon (Pulver)",
+          "1 TL Oregano",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Zwiebel, Rüebli und Knoblauch grob zerkleinern, in den Mixtopf geben und 5 Sekunden auf Stufe 5 hacken. Mit dem Spatel nach unten schieben.",
+          "Olivenöl zugeben und 4 Minuten bei 120 °C auf Stufe 1 dünsten.",
+          "Hackfleisch zugeben und 6 Minuten bei 120 °C im Linkslauf auf Rührstufe anbraten, bis es nicht mehr rosa ist.",
+          "Tomaten, Bouillon, Oregano, Salz und Pfeffer zugeben und 25 Minuten bei 100 °C im Linkslauf auf Rührstufe köcheln lassen. Anstelle des Messbechers den Gareinsatz als Spritzschutz aufsetzen, damit die Sauce eindickt.",
+          "Während die Sauce kocht, die Spaghetti in Salzwasser nach Packungsangabe bissfest kochen.",
+          "Spaghetti mit der Sauce mischen und mit Grana Padano bestreuen.",
+          "Tipp für die Lunchboxen: Mehr Sauce einfüllen, die Pasta saugt sie über Nacht auf."
+        ]
+      },
+      {
+        "id": "tm-rote-linsen-dal",
+        "name": "Rotes Linsen-Dal mit Kokosmilch und Reis",
+        "tags": [
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "30 Min.",
+        "minutes": 30,
+        "protein": 28,
+        "kcal": 730,
+        "items": [
+          [
+            "rotelinsen",
+            250
+          ],
+          [
+            "kokosmilch",
+            1
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            2
+          ],
+          [
+            "ingwer",
+            20
+          ],
+          [
+            "currypaste",
+            0.25
+          ],
+          [
+            "tomaten",
+            2
+          ],
+          [
+            "spinat",
+            150
+          ],
+          [
+            "jasminreis",
+            320
+          ]
+        ],
+        "pantry": [
+          "Öl",
+          "Gemüsebouillon",
+          "Salz",
+          "Kreuzkümmel"
+        ],
+        "ingredients": [
+          "250 g rote Linsen",
+          "1 Dose Kokosmilch (400 ml)",
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "20 g Ingwer",
+          "1 EL rote Currypaste",
+          "2 Dosen gehackte Tomaten (je 230 g)",
+          "150 g Blattspinat, tiefgekühlt",
+          "320 g Jasminreis",
+          "300 ml Wasser",
+          "1 EL Öl",
+          "1 TL Kreuzkümmel",
+          "1 TL Gemüsebouillon (Pulver)",
+          "Salz"
+        ],
+        "steps": [
+          "Reis in einem Topf nach Packungsangabe kochen.",
+          "Zwiebel, Knoblauch und Ingwer grob zerkleinern, in den Mixtopf geben und 5 Sekunden auf Stufe 5 hacken. Öl, Currypaste und Kreuzkümmel zugeben und 3 Minuten bei 100 °C auf Stufe 1 andünsten.",
+          "Linsen in einem Sieb abspülen und mit Tomaten, Kokosmilch, Wasser und Bouillon in den Mixtopf geben.",
+          "18 Minuten bei 100 °C im Linkslauf auf Rührstufe garen (Messbecher aufgesetzt).",
+          "Gefrorenen Spinat zugeben und 3 Minuten bei 100 °C im Linkslauf auf Rührstufe weiterkochen. Mit Salz abschmecken.",
+          "Das Dal über den Reis geben.",
+          "Tipp für die Lunchboxen: Das Dal schmeckt am nächsten Tag noch intensiver."
+        ]
+      },
+      {
+        "id": "tm-polenta-pilzragout",
+        "name": "Cremige Polenta mit Pilzragout",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "35 Min.",
+        "minutes": 35,
+        "protein": 26,
+        "kcal": 660,
+        "items": [
+          [
+            "polenta",
+            250
+          ],
+          [
+            "milch",
+            0.5
+          ],
+          [
+            "champignons",
+            500
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "knoblauch",
+            1
+          ],
+          [
+            "grana",
+            1
+          ],
+          [
+            "peterli",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Butter",
+          "Gemüsebouillon",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "250 g Polenta (Maisgriess)",
+          "500 ml Vollmilch",
+          "700 ml Wasser",
+          "500 g Champignons",
+          "1 Zwiebel",
+          "1 Knoblauchzehe",
+          "120 g Grana Padano, gerieben",
+          "1 Topf Peterli",
+          "2 EL Olivenöl",
+          "1 EL Butter",
+          "1 EL Gemüsebouillon (Pulver)",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Milch, Wasser, Bouillon und 1 TL Salz in den Mixtopf geben und 7 Minuten bei 100 °C auf Stufe 1 aufkochen.",
+          "Polenta zugeben und 15 Minuten bei 100 °C im Linkslauf auf Rührstufe garen (Messbecher aufgesetzt).",
+          "In der Zwischenzeit Champignons in Scheiben schneiden, Zwiebel und Knoblauch fein hacken. Pilze in einer grossen Pfanne in Olivenöl 8 Minuten kräftig anbraten, Zwiebel und Knoblauch zugeben und 3 Minuten mitbraten.",
+          "Grana Padano und Butter in die Polenta rühren (30 Sekunden im Linkslauf auf Rührstufe).",
+          "Polenta auf Teller verteilen, das Pilzragout darübergeben und mit gehacktem Peterli bestreuen."
+        ]
+      },
+      {
+        "id": "tm-minestrone-hoernli",
+        "name": "Minestrone mit Hörnli und Kichererbsen",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "35 Min.",
+        "minutes": 35,
+        "protein": 28,
+        "kcal": 640,
+        "items": [
+          [
+            "ruebli",
+            2
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "kartoffeln",
+            250
+          ],
+          [
+            "gemuesemix",
+            300
+          ],
+          [
+            "tomaten",
+            2
+          ],
+          [
+            "hoernli",
+            160
+          ],
+          [
+            "kichererbsen",
+            1
+          ],
+          [
+            "grana",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Gemüsebouillon",
+          "Oregano",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "2 Rüebli",
+          "1 Zwiebel",
+          "250 g Kartoffeln",
+          "300 g Gemüsemischung, tiefgekühlt",
+          "2 Dosen gehackte Tomaten (je 230 g)",
+          "160 g Hörnli",
+          "1 Dose Kichererbsen (400 g)",
+          "60 g Grana Padano, gerieben",
+          "800 ml Wasser",
+          "2 EL Olivenöl",
+          "1 EL Gemüsebouillon (Pulver)",
+          "1 TL Oregano",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Rüebli, Zwiebel und Kartoffeln in kleine Würfel schneiden.",
+          "Zwiebel in den Mixtopf geben, 5 Sekunden auf Stufe 4 hacken. Olivenöl zugeben und 3 Minuten bei 100 °C auf Stufe 1 dünsten.",
+          "Rüebli, Kartoffeln, Tomaten, Wasser, Bouillon und Oregano zugeben und 15 Minuten bei 100 °C im Linkslauf auf Rührstufe garen (Messbecher aufgesetzt).",
+          "Gemüsemischung, abgespülte Kichererbsen und Hörnli zugeben und weitere 10 Minuten bei 100 °C im Linkslauf auf Rührstufe garen, bis die Hörnli weich sind.",
+          "Mit Salz und Pfeffer abschmecken und mit Grana Padano bestreuen.",
+          "Tipp für die Lunchboxen: Die Hörnli saugen Flüssigkeit auf. Beim Aufwärmen etwas Wasser zugeben."
+        ]
+      },
+      {
+        "id": "tm-lauch-kartoffelsuppe",
+        "name": "Lauch-Kartoffel-Suppe mit Gruyère-Crostini",
+        "tags": [
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "35 Min.",
+        "minutes": 35,
+        "protein": 26,
+        "kcal": 690,
+        "items": [
+          [
+            "lauch47",
+            500
+          ],
+          [
+            "kartoffeln",
+            500
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "rahm",
+            100
+          ],
+          [
+            "brot",
+            1
+          ],
+          [
+            "gruyere",
+            1
+          ]
+        ],
+        "pantry": [
+          "Butter",
+          "Gemüsebouillon",
+          "Muskat",
+          "Salz",
+          "Pfeffer"
+        ],
+        "ingredients": [
+          "500 g Lauch",
+          "500 g Kartoffeln",
+          "1 Zwiebel",
+          "100 g Vollrahm",
+          "1 Ruchbrot (500 g)",
+          "130 g Gruyère, gerieben",
+          "1 EL Butter",
+          "700 ml Wasser",
+          "1 EL Gemüsebouillon (Pulver)",
+          "Muskat, Salz, Pfeffer"
+        ],
+        "steps": [
+          "Backofen auf 220 °C Oberhitze vorheizen. Brot in Scheiben schneiden, auf ein Blech legen und mit Gruyère belegen.",
+          "Lauch in Ringe schneiden, Kartoffeln schälen und würfeln, Zwiebel grob zerkleinern.",
+          "Zwiebel und Butter in den Mixtopf geben und 3 Minuten bei 100 °C auf Stufe 1 dünsten. Lauch zugeben und 3 Minuten mitdünsten.",
+          "Kartoffeln, Wasser und Bouillon zugeben und 20 Minuten bei 100 °C auf Stufe 1 garen (Messbecher aufgesetzt). Währenddessen die Crostini 8 Minuten im Ofen überbacken.",
+          "Rahm zugeben und 1 Minute langsam von Stufe 1 auf Stufe 8 steigernd pürieren. Mit Muskat, Salz und Pfeffer abschmecken.",
+          "Die Suppe mit den Crostini servieren."
+        ]
+      },
+      {
+        "id": "tm-pizza-pilze-mozzarella",
+        "name": "Pizza vom Blech mit Thermomix-Teig, Pilzen und Mozzarella",
+        "tags": [
+          "italienisch",
+          "vegetarisch",
+          "thermomix"
+        ],
+        "time": "60 Min.",
+        "minutes": 60,
+        "protein": 34,
+        "kcal": 830,
+        "items": [
+          [
+            "mehl",
+            600
+          ],
+          [
+            "tomaten",
+            2
+          ],
+          [
+            "knoblauch",
+            1
+          ],
+          [
+            "mozzarella",
+            3
+          ],
+          [
+            "champignons",
+            250
+          ],
+          [
+            "basilikum",
+            1
+          ]
+        ],
+        "pantry": [
+          "Olivenöl",
+          "Trockenhefe",
+          "Salz",
+          "Oregano"
+        ],
+        "ingredients": [
+          "600 g Weissmehl",
+          "1 Beutel Trockenhefe (7 g)",
+          "330 ml lauwarmes Wasser",
+          "2 EL Olivenöl",
+          "1,5 TL Salz",
+          "2 Dosen gehackte Tomaten (je 230 g)",
+          "1 Knoblauchzehe",
+          "3 Mozzarella (je 150 g)",
+          "250 g Champignons",
+          "1 Topf Basilikum",
+          "1 TL Oregano"
+        ],
+        "steps": [
+          "Wasser, Hefe, Olivenöl, Salz und Mehl in den Mixtopf geben, 5 Sekunden auf Stufe 5 mischen und dann 3 Minuten auf Teigstufe kneten.",
+          "Den Teig herausnehmen, mit einem feuchten Tuch bedecken und 30 Minuten an einem warmen Ort gehen lassen. Den Mixtopf kurz ausspülen.",
+          "Knoblauch in den Mixtopf geben, 3 Sekunden auf Stufe 7 hacken. Tomaten, Oregano und eine Prise Salz zugeben und 10 Minuten bei 100 °C auf Stufe 1 köcheln lassen.",
+          "Backofen auf 240 °C Ober- und Unterhitze vorheizen. Champignons in Scheiben schneiden, Mozzarella zerzupfen.",
+          "Den Teig auf einem Blech mit Backpapier ausrollen, mit der Sauce bestreichen und mit Pilzen und Mozzarella belegen.",
+          "12 bis 15 Minuten backen, bis der Rand goldbraun ist. Mit Basilikum bestreuen.",
+          "Tipp für die Lunchboxen: Kalt und aufgewärmt gut. Eine Hälfte kann gleich eingepackt werden."
+        ]
+      },
+      {
+        "id": "tm-poulet-pilz-rahm",
+        "name": "Poulet-Pilz-Geschnetzeltes in Rahmsauce mit Hörnli",
+        "tags": [
+          "poulet",
+          "thermomix"
+        ],
+        "time": "35 Min.",
+        "minutes": 35,
+        "protein": 48,
+        "kcal": 790,
+        "items": [
+          [
+            "pouletbrust",
+            500
+          ],
+          [
+            "champignons",
+            250
+          ],
+          [
+            "zwiebeln",
+            1
+          ],
+          [
+            "rahm",
+            200
+          ],
+          [
+            "hoernli",
+            320
+          ],
+          [
+            "peterli",
+            1
+          ]
+        ],
+        "pantry": [
+          "Öl",
+          "Hühnerbouillon",
+          "Salz",
+          "Pfeffer",
+          "Paprikapulver"
+        ],
+        "ingredients": [
+          "500 g Pouletbrust",
+          "250 g Champignons",
+          "1 Zwiebel",
+          "200 g Vollrahm",
+          "320 g Hörnli",
+          "1 Topf Peterli",
+          "2 EL Öl",
+          "200 ml Wasser",
+          "1 TL Hühnerbouillon (Pulver)",
+          "1 TL Paprikapulver",
+          "Salz, Pfeffer"
+        ],
+        "steps": [
+          "Pouletbrust in dünne Streifen schneiden und mit Salz, Pfeffer und Paprikapulver würzen. Champignons in Scheiben schneiden.",
+          "Hörnli in einem Topf in Salzwasser nach Packungsangabe bissfest kochen.",
+          "Zwiebel grob zerkleinern, in den Mixtopf geben und 5 Sekunden auf Stufe 4 hacken. Öl zugeben und 3 Minuten bei 120 °C auf Stufe 1 dünsten.",
+          "Pouletstreifen zugeben und 6 Minuten bei 120 °C im Linkslauf auf Rührstufe anbraten. Champignons zugeben und 4 Minuten weiterbraten.",
+          "Wasser, Bouillon und Rahm zugeben und 8 Minuten bei 100 °C im Linkslauf auf Rührstufe köcheln lassen. Mit Salz und Pfeffer abschmecken.",
+          "Hörnli abgiessen, mit dem Geschnetzelten mischen und mit gehacktem Peterli bestreuen.",
+          "Tipp für die Lunchboxen: Mit etwas mehr Sauce einfüllen, die Hörnli saugen sie auf."
         ]
       }
     ],

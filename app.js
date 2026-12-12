@@ -23,7 +23,7 @@ const MOODS = [
   ["schnell", "Schnell"], ["guenstig", "Günstig"], ["aufwendig", "Gern länger kochen"],
   ["vegi", "Mehr Vegi"], ["protein", "Mehr Protein"], ["italienisch", "Italienisch"]
 ];
-const FILTERS = [["alle", "Alle"], ["schnell", "Schnell"], ["guenstig", "Günstig"], ["vegi", "Vegi"], ["protein", "Viel Protein"], ["italienisch", "Italienisch"], ["fleisch", "Fleisch & Fisch"], ["plan", "Im Plan"]];
+const FILTERS = [["alle", "Alle"], ["schnell", "Schnell"], ["guenstig", "Günstig"], ["vegi", "Vegi"], ["protein", "Viel Protein"], ["italienisch", "Italienisch"], ["thermomix", "Thermomix"], ["fleisch", "Fleisch & Fisch"], ["plan", "Im Plan"]];
 
 /* Illustrationen pro Gerichtsart */
 const ART = {
@@ -577,6 +577,7 @@ function matchFilter(w, r, s) {
     case "vegi": return r.tags.includes("vegetarisch");
     case "protein": return (r.protein || 0) >= 30;
     case "italienisch": return r.tags.includes("italienisch");
+    case "thermomix": return r.tags.includes("thermomix");
     case "fleisch": return !r.tags.includes("vegetarisch");
     case "plan": return Object.values(s.sel).includes(r.id);
     default: return true;
@@ -594,7 +595,7 @@ function dishGrid(w) {
   return `<div class="grid">${list.map(r => {
     const on = DAYS.filter(([k]) => s.sel[k] === r.id).map(d => d[1]);
     return `<button class="dish" data-recipe="${r.id}" data-week="${w.id}">${on.length ? `<span class="inplan">${on.join(" · ")}</span>` : ""}${art(r)}
-      <span class="txt"><b>${esc(r.name)}</b><span>${esc(r.time)} · ${chf(perPortion(w, r))}${r.kcal ? ` · ${r.kcal} kcal` : ""}${r.protein ? ` · ${r.protein} g Prot.` : ""}</span></span></button>`;
+      <span class="txt"><b>${esc(r.name)}</b><span>${esc(r.time)} · ${chf(perPortion(w, r))}${r.kcal ? ` · ${r.kcal} kcal` : ""}${r.protein ? ` · ${r.protein} g Prot.` : ""}${r.tags.includes("thermomix") ? " · Thermomix" : ""}</span></span></button>`;
   }).join("")}</div>`;
 }
 function viewGerichte(w) {
